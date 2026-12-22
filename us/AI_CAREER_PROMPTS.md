@@ -398,3 +398,51 @@ Resume:
 [PASTE]
 """
 ```
+
+---
+
+## Part 5 — AI training job search (added December 2026)
+
+### P22 — AI Job Research Assistant (active projects)
+
+Use an assistant **with web search turned on**. Attach your CV (remove your address and phone number first). The first paragraph is the core prompt; the rest makes the output easy to check.
+
+```
+Act as my AI job research assistant. Analyze my attached CV and identify actively recruiting AI training, AI evaluation, data annotation, and domain expert opportunities that match my qualifications.
+
+Prioritize opportunities with recruitment activity within the past 7–14 days. Search official career pages, recruiter announcements, and recent discussions on LinkedIn, Reddit, and other publicly accessible communities.
+
+For each opportunity, provide the platform, project or role name, required skills, location eligibility, compensation if verified, application link, evidence of recent recruitment activity, and date of verification.
+
+Rank opportunities based on my qualifications and strength of evidence. Do not label an opportunity as actively recruiting solely because its application page is accessible. Clearly identify any information that cannot be verified.
+
+My context: I live in [STATE], USA; work authorization: [e.g., US citizen / permanent resident / F-1 OPT]; languages: [LIST + LEVEL]; available [X] hours per week; minimum acceptable rate: [$/hr].
+
+Output format:
+1. A table sorted by rank with columns: Rank | Platform | Project/role | Fit to my CV (1–5, with reason) | Eligibility for my location | Compensation (verified / reported / unknown) | Official application link | Evidence of recent activity (link + date) | Evidence strength (strong / medium / weak) | Date you verified it.
+2. A separate "Watch list" for platforms with open application pages but no recruitment evidence in the past 14 days.
+3. A list of anything you could not verify, and why.
+Only use links on the platform's own domain or its applicant tracking system (Greenhouse, Lever, Workable, Ashby). Never include listings that ask for payment.
+```
+
+### P23 — Recruiter-View CV Tailor for an AI Training Project
+
+```
+Act as a recruiter for this AI training project. Compare my original CV against the attached job description. Identify relevant skills, experience, and qualifications. Rewrite my CV to emphasize the expertise required for this specific role while maintaining factual accuracy. Optimize its keywords and structure, but do not invent qualifications, certifications, employment history, or technical skills. Highlight any genuine qualification gaps.
+
+Then give me:
+1. A one-line headline and a 2–3 sentence summary written for this listing.
+2. The 5 keywords from the listing that now appear in my CV, and where.
+3. A list of genuine gaps (things the listing asks for that my CV does not show), each marked "real gap" or "I may have this, ask me".
+4. Questions you need me to answer before you can add any metric or detail. Do not guess numbers.
+
+Original CV:
+"""
+[PASTE CV]
+"""
+
+Job description:
+"""
+[PASTE LISTING]
+"""
+```

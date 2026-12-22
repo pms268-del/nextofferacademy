@@ -21,14 +21,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import directory_data as D  # noqa: E402
 import evidence_data as E  # noqa: E402
+sys.path.insert(0, os.path.join(ROOT, "shared"))
+import ai_platforms  # noqa: E402  (shared tiered AI directory)
 
 BUILD = os.path.join(ROOT, "build")
 MANUSCRIPT = os.path.join(ROOT, "manuscript")
 TITLE = "Remote Work Playbook 2026"
 SUBTITLE = "Panduan Mendapatkan Pekerjaan Remote & Freelance Internasional dari Indonesia"
-CHAPTERS = ["00_front.md", "01_bab1.md", "02_bab2.md", "03_bab3.md", "04_bab4.md",
+CHAPTERS = ["00_front.md", "01_bab1.md", "01a_strategi_ai.md", "01b_direktori_ai.md", "02_bab2.md", "03_bab3.md", "04_bab4.md",
             "05_bab5.md", "06_bab6.md", "07_lampiran.md"]
-CHAPTER_IDS = {"bab1": 1, "bab2": 2, "bab3": 3, "bab4": 4, "bab5": 5, "bab6": 6}
+CHAPTER_IDS = {"bab1": 1, "bab-strategi-ai": 2, "bab-direktori-ai": 3,
+               "bab2": 4, "bab3": 5, "bab4": 6, "bab5": 7, "bab6": 8}
 
 
 # ----------------------------------------------------------------- CSV
@@ -125,6 +128,7 @@ def assemble_markdown(directory, evidence):
     counts = Counter(r["eligible_indonesia"] for r in directory)
     md = "\n\n".join(open(os.path.join(MANUSCRIPT, c), encoding="utf-8").read() for c in CHAPTERS)
     md = re.sub(r"\{\{COUNT:(.+?)\}\}", lambda m: str(counts.get(m.group(1), 0)), md)
+    md = ai_platforms.render(md, "id")
     md = md.replace("{{TOTAL}}", str(len(directory)))
     md = md.replace("{{TABLE:A}}", directory_table(directory, "A."))
     md = md.replace("{{TABLE:B}}", directory_table(directory, "B."))
@@ -143,7 +147,7 @@ def assemble_markdown(directory, evidence):
     if leftovers:
         raise ValueError(f"Unresolved placeholders: {leftovers}")
     header = (f"---\ntitle: \"{TITLE}\"\nsubtitle: \"{SUBTITLE}\"\nlang: id\n"
-              f"date: \"Edisi Oktober 2026 — data diverifikasi 21 Oktober 2026\"\n---\n\n")
+              f"date: \"Edisi Desember 2026 — bab AI diverifikasi 22 Desember 2026; data lain 21 Oktober 2026\"\n---\n\n")
     return header + md
 
 
@@ -227,7 +231,7 @@ def cover_html(total):
     return f"""<!doctype html><html lang="id"><head><meta charset="utf-8"><title>{TITLE}</title>
 <style>{css}</style></head><body class="cover-body">
 <section class="cover">
-  <div class="cover-top">EDISI OKTOBER 2026 · DATA DIVERIFIKASI 21 OKTOBER 2026</div>
+  <div class="cover-top">EDISI DESEMBER 2026 · BAB AI DIVERIFIKASI 22 DES 2026 · DATA LAIN 21 OKT 2026</div>
   <div class="cover-main">
     <div class="cover-kicker">PANDUAN KARIER</div>
     <h1 class="cover-title">Remote Work<br>Playbook 2026</h1>
@@ -294,6 +298,7 @@ def main():
     directory = D.rows_as_dicts()
     evidence = E.rows_as_dicts()
     write_csvs(directory, evidence)
+    ai_platforms.write_csv(os.path.join(ROOT, "AI_PLATFORM_DIRECTORY_ID.csv"), "id")
 
     md = assemble_markdown(directory, evidence)
     md_out = os.path.join(ROOT, "REMOTE_WORK_PLAYBOOK_ID.md")

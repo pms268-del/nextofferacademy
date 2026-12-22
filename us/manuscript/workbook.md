@@ -15,7 +15,7 @@ This workbook goes with the *US Remote Job Playbook*. Print it or copy the table
 
 # Exercise 1: Your Skills & Proof Inventory {#wb-1 .unnumbered}
 
-*(Chapters 1, 7, 9.)* List what you can **prove**. This inventory feeds every resume, profile, and AI interview.
+*(Chapters 1, 9, 11.)* List what you can **prove**. This inventory feeds every resume, profile, and AI interview.
 
 | Skill / domain knowledge | Where I used it (role, project) | Proof (number, result, link) | Platforms/jobs it fits |
 |------------------------|-------------------------------|----------------------------|----------------------|
@@ -56,7 +56,7 @@ This workbook goes with the *US Remote Job Playbook*. Print it or copy the table
 
 # Exercise 3: Assessment & AI-Interview Prep Sheet {#wb-3 .unnumbered}
 
-*(Chapters 7 and 10.)* Fill this in before every one-shot assessment or AI interview.
+*(Chapters 9 and 12.)* Fill this in before every one-shot assessment or AI interview.
 
 | Item | Notes |
 |---|---|
@@ -78,7 +78,7 @@ This workbook goes with the *US Remote Job Playbook*. Print it or copy the table
 
 # Exercise 4: STAR Story Bank {#wb-4 .unnumbered}
 
-*(Chapter 10, prompt P15.)* Aim for 8 stories. Each should take 60–90 seconds to tell aloud.
+*(Chapter 12, prompt P15.)* Aim for 8 stories. Each should take 60–90 seconds to tell aloud.
 
 | Theme | Situation & Task | Action (what I did) | Result (number) | Questions it answers |
 |-----|----------------|-------------------|---------------|--------------------|
@@ -95,7 +95,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Exercise 5: Freelance Offer Builder {#wb-5 .unnumbered}
 
-*(Chapter 8.)*
+*(Chapter 10.)*
 
 **My offer sentence:** I help ______________________ (client) achieve ______________________ (outcome) by ______________________ (service), delivered in __________ (timeframe).
 
@@ -109,7 +109,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Exercise 6: Pricing Worksheet {#wb-6 .unnumbered}
 
-*(Chapter 8, prompt P13.)* `Quote = (target take-home hourly × hours) ÷ (1 − platform fee)`
+*(Chapter 10, prompt P13.)* `Quote = (target take-home hourly × hours) ÷ (1 − platform fee)`
 
 | Line | Value |
 |---|---|
@@ -123,7 +123,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Tracker 1: 7-Day Urgent Income {#wb-t1 .unnumbered}
 
-*(Chapter 12, Track 1.)*
+*(Chapter 14, Track 1.)*
 
 | Day | Focus | Actions | Done? | Notes / results |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Tracker 2: 30-Day Stable Employment {#wb-t2 .unnumbered}
 
-*(Chapter 12, Track 2.)*
+*(Chapter 14, Track 2.)*
 
 | Week | Milestones | Target | Actual |
 |---|---|---|---|
@@ -163,7 +163,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Tracker 3: Application Pipeline {#wb-t3 .unnumbered}
 
-*(Chapters 9 and 11.)* Stages: Applied → Screen → Interview → Final → Offer / Closed.
+*(Chapters 11 and 13.)* Stages: Applied → Screen → Interview → Final → Offer / Closed.
 
 | Date | Company / platform | Role / link | Fit (1–10) | Contact(s) messaged | Stage | Next step & date |
 |----|------------------|-----------|----------|-------------------|-----|----------------|
@@ -188,7 +188,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Tracker 4: Networking Log {#wb-t4 .unnumbered}
 
-*(Chapter 11.)* Template codes: T1–T17.
+*(Chapter 13.)* Template codes: T1–T17.
 
 | Date | Name | Title / company | How found (alumni, posting, etc.) | Template | Reply? | Follow-up date | Outcome |
 |----|----|---------------|---------------------------------|--------|------|--------------|-------|
@@ -230,7 +230,7 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 
 # Tracker 5: Income & Payouts {#wb-t5 .unnumbered}
 
-*(Chapter 5.)* Track every payout. Set aside 25–30% of 1099 income for taxes.
+*(Chapter 7.)* Track every payout. Set aside 25–30% of 1099 income for taxes.
 
 | Date | Platform / client | Work (task IDs, hours) | Gross $ | Fee $ | Net $ | Tax set-aside $ | Paid on time? |
 |----|-----------------|----------------------|-------|-----|-----|---------------|-------------|
@@ -251,9 +251,54 @@ Suggested themes: conflict · mistake · tight deadline · difficult customer ·
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
 
+# Tracker 6: AI Job Applications {#wb-t6 .unnumbered}
+
+*(Chapter 3.)* One row per AI training lead. Move a row forward only when the step is done. **Status:** Lead → Verified → Applied → Assessment → Onboarding → Active → Ended / Stalled / Rejected.
+
+| Date | Platform · project | Signal + date | Official page? | Referral | CV version | Deadline | Status | Next action |
+|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+
+# Worksheet: AI Skills Map {#wb-ai-map .unnumbered}
+
+*(Chapter 3, Strategy 5.)* Fill in once, update monthly. This decides which AI listings you target and which CV version you send.
+
+| Item | My answer | Proof I can show |
+|---|---|---|
+| Main field and years |   |   |
+| Degrees, licences, certifications |   |   |
+| Languages and level (native / fluent / working) |   |   |
+| Coding languages actually used |   |   |
+| Writing or editing experience |   |   |
+| Industry niche (e.g., retail, healthcare, logistics) |   |   |
+| Work authorization and state |   |   |
+| Hours per week and time window |   |   |
+| CV versions I keep (generalist / expert / language / coding) |   |   |
+
+# Checklist: AI Job Weekly Routine {#wb-ai-week .unnumbered}
+
+*(Chapter 3.)*
+
+- [ ] AI-JOBS email filter and phone notifications working
+- [ ] 3+ verified active listings applied to with a tailored CV
+- [ ] All invitations answered within 24 hours
+- [ ] 1–2 referral requests sent where there is a real match
+- [ ] Communities and saved searches checked 4+ days
+- [ ] Internal channels checked every working day (if accepted anywhere)
+- [ ] Prompt P22 re-run; watch list updated
+- [ ] Industry news read; any platform risk noted
+- [ ] At least two income sources active or in progress
+
 # Worksheet: Scam Check {#wb-scam .unnumbered}
 
-*(Chapter 5.)* Run this on any unexpected offer. **One "yes" = stop.**
+*(Chapter 7.)* Run this on any unexpected offer. **One "yes" = stop.**
 
 | Question | Yes | No |
 |---|---|---|
@@ -271,7 +316,7 @@ Report: ReportFraud.ftc.gov · ic3.gov · the platform's "Report" button.
 
 # Worksheet: Weekly Review {#wb-review .unnumbered}
 
-*(Chapter 12, prompt P20.)* Fill in every Friday.
+*(Chapter 14, prompt P20.)* Fill in every Friday.
 
 | Question | Week 1 | Week 2 | Week 3 | Week 4 |
 |---|---|---|---|---|

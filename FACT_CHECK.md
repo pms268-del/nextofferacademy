@@ -66,7 +66,7 @@
 
 | # | Celah | Dampak | Tindakan yang disarankan |
 |---|---|---|---|
-| 1 | **Halluminate:** tidak ditemukan program kontributor/AI training yang terbuka untuk Indonesia; yang ditemukan hanya lowongan full-time di SF | Bab 2 tidak memuat alur seleksi Halluminate | Hubungi Halluminate atau pantau halaman karier mereka |
+| 1 | **Halluminate:** tidak ditemukan program kontributor/AI training yang terbuka untuk Indonesia; yang ditemukan hanya lowongan full-time di SF | Bab 4 tidak memuat alur seleksi Halluminate | Hubungi Halluminate atau pantau halaman karier mereka |
 | 2 | **DataAnnotation:** daftar negara resmi tidak dipublikasikan; label "Tidak" berdasar beberapa sumber pihak ketiga | Kemungkinan kecil salah klasifikasi | Cek dropdown negara di halaman pendaftaran resmi |
 | 3 | **Outlier:** daftar negara resmi & tarif terkini untuk Indonesia; metode pembayaran hanya dari pihak ketiga | Tarif di naskah berasal dari listing 2024–2025 | Cek dashboard/help center Outlier |
 | 4 | **Alignerr & micro1:** kelayakan Indonesia dan metode pembayaran untuk Indonesia | Label "Belum terverifikasi" | Tanyakan saat onboarding; cek FAQ pembayaran Labelbox |
@@ -88,4 +88,25 @@
 1. Jalankan pengecek tautan otomatis (misalnya `lychee` atau skrip `requests`) dari jaringan tanpa pembatasan, lalu perbarui baris yang tautannya mati.
 2. Isi `[LIVE DIRECTORY URL]` di naskah (`manuscript/*.md`, `scripts/build.py`) setelah situs siap, lalu jalankan `python3 scripts/build.py`.
 3. Jadwalkan pembaruan direktori setiap bulan. Kolom `tanggal_verifikasi` dan `kekuatan_bukti` di CSV dirancang untuk itu.
-4. Mintalah satu pembaca dengan latar konsultan pajak untuk meninjau Bab 6 bagian pajak.
+4. Mintalah satu pembaca dengan latar konsultan pajak untuk meninjau Bab 8 bagian pajak.
+
+## 7. Pembaruan Desember 2026 (bab AI)
+
+Tanggal verifikasi: **22 Desember 2026**. Catatan riset lengkap: `research/2026-12_AI_JOBS_UPDATE.md`. Data platform: `shared/ai_platforms.py`.
+
+**Diverifikasi dari sumber resmi:** program referral Mercor (20% dari penghasilan, berlaku sejak 14 Jan 2026), Instant Offer Mercor yang punya batas waktu, workspace Slack per proyek di Mercor, migrasi CrowdGen ke Appen Experts, aturan komunitas RWS TrainAI (gratis, tanpa biaya, domain rws.com/moravia.com), talent hub Welo Data, dashboard pembayaran Handshake (termasuk bayaran referral), dan klaim jaringan TELUS Digital serta ekspansinya di Indonesia.
+
+**Dari media/pihak ketiga (diberi label):** restrukturisasi Scale AI (4 Des 2026), insiden keamanan Mercor dan penghentian sementara oleh klien, keluhan pembayaran Project Dawn, settlement klasifikasi pekerja senilai US$25,9 juta, settlement McKinney v. Scale AI, dan penutupan Sama.
+
+**Tidak bisa diverifikasi:**
+
+| # | Klaim | Penanganan di buku |
+|---|---|---|
+| 17 | Syarat dan nominal referral resmi Outlier dan DataAnnotation | Ditulis "dilaporkan pihak ketiga / laporan kontributor" |
+| 18 | Tautan dan jumlah anggota komunitas Reddit, Discord, Facebook, Telegram, WhatsApp | Tidak dicantumkan; buku memberi cara mencari |
+| 19 | Jumlah kontributor dan peringkat popularitas platform | Tier memakai metode kualitatif; angka perusahaan ditandai sebagai klaim |
+| 20 | Pembagian peran Handshake untuk Indonesia | Ditulis "terbatas, belum terverifikasi resmi" |
+| 21 | Penutupan Sama (hanya Wikipedia yang mengutip TIME) | Ditandai "belum dikonfirmasi independen" |
+| 22 | Settlement US$25,9 juta (satu situs sekunder) | Ditandai "dilaporkan" |
+| 23 | Data Pareto AI, LILT, iMerit, LXT, Defined.ai, Clickworker/UHRS, Uber AI Solutions | Tetap memakai data Oktober dengan label "tidak dicek ulang Des" |
+| 24 | Alokasi jam 20/40/60/80 | Hanya ilustrasi, ditulis eksplisit sebagai contoh |

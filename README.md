@@ -9,6 +9,8 @@
 | `REMOTE_WORK_PLAYBOOK_ID.pdf` | Panduan lengkap siap terbit (A4, daftar isi yang bisa diklik, bookmark PDF, tautan sumber aktif) |
 | `REMOTE_WORK_PLAYBOOK_ID.md` | Naskah gabungan yang bisa diedit (dihasilkan dari `manuscript/`) |
 | `REMOTE_WORK_DIRECTORY.csv` | Basis data 102 platform terverifikasi (siap dipakai untuk situs web) |
+| `AI_PLATFORM_DIRECTORY_ID.csv` | Direktori 27 platform AI training bertingkat (Tier 1–3), dibuat dari `shared/ai_platforms.py` (edisi Desember 2026, Bab 2–3) |
+| `EDITORIAL_CHANGELOG_ID.md` | Catatan perubahan editorial edisi Desember 2026 |
 | `RESEARCH_EVIDENCE.csv` | 87 klaim dengan jenis bukti, kekuatan, tanggal, dan sumber |
 | `AI_CAREER_PROMPTS.md` | 18 prompt CV, lamaran, wawancara, dan networking |
 | `ACTION_WORKBOOK.md` | Checklist & tracker (lamaran, networking, pendapatan, review mingguan) |

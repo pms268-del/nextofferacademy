@@ -6,7 +6,7 @@ All {{TOTAL}} entries, with roles, requirements, pay, application steps, payment
 
 # Appendix B: Worker Evidence Table {#appendix-b .unnumbered}
 
-{{EVCOUNT}} documented items. Types: OFFICIAL, JOURNALISM, DATA, REVIEWS, ANECDOTE (see Chapter 6). The same data, with more columns, is in `WORKER_SUCCESS_RESEARCH.csv`.
+{{EVCOUNT}} documented items. Types: OFFICIAL, JOURNALISM, DATA, REVIEWS, ANECDOTE (see Chapter 8). The same data, with more columns, is in `WORKER_SUCCESS_RESEARCH.csv`.
 
 {{EVIDENCE}}
 

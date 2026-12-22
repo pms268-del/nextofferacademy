@@ -345,6 +345,51 @@ Sesuaikan rencana 30 hari di Remote Work Playbook dengan situasi saya:
 Jangan menjanjikan penghasilan atau penerimaan.
 ```
 
+
+## Bagian E — Pencarian Kerja AI Training (ditambahkan Desember 2026)
+
+### P19 — Asisten Riset Pekerjaan AI (proyek yang sedang aktif)
+**Kegunaan:** Menemukan proyek AI training yang benar-benar sedang merekrut dan cocok dengan CV Anda. Pakai asisten AI yang **fitur pencarian web-nya aktif**. Lampirkan CV (hapus alamat dan nomor telepon). Paragraf pertama adalah inti prompt; sisanya membuat hasilnya mudah dicek. Versi bahasa Inggris (P22 di edisi Inggris) juga bisa dipakai apa adanya.
+```text
+Bertindaklah sebagai asisten riset pekerjaan AI saya. Analisis CV terlampir dan temukan peluang AI training, AI evaluation, data annotation, dan domain expert yang sedang aktif merekrut serta cocok dengan kualifikasi saya.
+
+Prioritaskan peluang dengan aktivitas rekrutmen dalam 7–14 hari terakhir. Cari di halaman karier resmi, pengumuman rekruter, dan diskusi terbaru di LinkedIn, Reddit, serta komunitas publik lain.
+
+Untuk setiap peluang, cantumkan: platform, nama proyek atau peran, skill yang dibutuhkan, kelayakan lokasi, kompensasi jika terverifikasi, tautan lamaran, bukti aktivitas rekrutmen terbaru, dan tanggal verifikasi.
+
+Urutkan peluang berdasarkan kecocokan dengan kualifikasi saya dan kekuatan buktinya. Jangan menandai sebuah peluang sebagai "sedang merekrut" hanya karena halaman lamarannya bisa dibuka. Tandai dengan jelas informasi yang tidak dapat diverifikasi.
+
+Konteks saya: tinggal di [KOTA], Indonesia; bahasa: [DAFTAR + LEVEL, termasuk bahasa daerah]; tersedia [X] jam per minggu; metode pembayaran yang saya punya: [rekening bank / Payoneer / PayPal]; tarif minimum: [US$/jam].
+
+Format hasil:
+1. Tabel berurutan dengan kolom: Peringkat | Platform | Proyek/peran | Kecocokan dengan CV (1–5, beserta alasan) | Terbuka untuk Indonesia? | Kompensasi (terverifikasi / dilaporkan / tidak diketahui) | Tautan lamaran resmi | Bukti aktivitas terbaru (tautan + tanggal) | Kekuatan bukti (kuat / sedang / lemah) | Tanggal Anda memverifikasi.
+2. "Daftar pantau" terpisah untuk platform yang halaman lamarannya terbuka tetapi tanpa bukti rekrutmen dalam 14 hari terakhir.
+3. Daftar hal yang tidak bisa Anda verifikasi, beserta alasannya.
+Hanya gunakan tautan di domain resmi platform atau sistem pelamar (Greenhouse, Lever, Workable, Ashby). Jangan pernah mencantumkan lowongan yang meminta pembayaran.
+```
+
+### P20 — Menyesuaikan CV dari Sudut Pandang Rekruter Proyek AI
+**Kegunaan:** Menulis ulang CV untuk satu listing AI training tanpa mengarang apa pun.
+```text
+Bertindaklah sebagai rekruter untuk proyek AI training ini. Bandingkan CV asli saya dengan deskripsi pekerjaan terlampir. Identifikasi skill, pengalaman, dan kualifikasi yang relevan. Tulis ulang CV saya agar menonjolkan keahlian yang dibutuhkan peran spesifik ini dengan tetap akurat secara faktual. Optimalkan kata kunci dan strukturnya, tetapi jangan mengarang kualifikasi, sertifikasi, riwayat kerja, atau skill teknis. Tunjukkan kesenjangan kualifikasi yang memang nyata.
+
+Lalu berikan:
+1. Headline satu baris dan ringkasan 2–3 kalimat yang ditulis untuk listing ini (dalam bahasa Inggris, karena hampir semua platform merekrut dalam bahasa Inggris).
+2. 5 kata kunci dari listing yang sekarang muncul di CV saya, dan di bagian mana.
+3. Daftar kesenjangan nyata (yang diminta listing tetapi tidak terlihat di CV saya), masing-masing ditandai "kesenjangan nyata" atau "mungkin saya punya, tanyakan".
+4. Pertanyaan yang harus saya jawab sebelum Anda menambahkan angka atau detail. Jangan menebak angka.
+
+CV asli:
+"""
+[TEMPEL CV]
+"""
+
+Deskripsi pekerjaan:
+"""
+[TEMPEL LISTING]
+"""
+```
+
 ---
 
 *Alat AI berubah cepat (model, batas pemakaian gratis, fitur). Periksa halaman harga resmi setiap alat sebelum berlangganan paket berbayar.*

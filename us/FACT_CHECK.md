@@ -92,7 +92,7 @@ Result: 71 entries, of which 30 are Apply Now, 34 Explore, 6 Caution and 1 Unava
 - [ ] Re-check pay on every Apply Now listing (listings change weekly).
 - [ ] Open each Reddit source directly and confirm the quoted content.
 - [ ] Resolve U1–U16 above.
-- [ ] Have a US tax professional review the tax paragraphs in Chapter 5 and the W-2 vs. 1099 table in Chapter 4.
+- [ ] Have a US tax professional review the tax paragraphs in Chapter 7 and the W-2 vs. 1099 table in Chapter 6.
 - [ ] Re-run `python3 us/scripts/build.py` after edits, then spot-check the TOC page numbers.
 
 ## 6. What the book does **not** claim
@@ -101,3 +101,37 @@ Result: 71 entries, of which 30 are Apply Now, 34 Explore, 6 Caution and 1 Unava
 - It does not present anecdotes as typical results; each anecdote is labeled.
 - It does not contain fabricated listings, testimonials, interviews, or earnings. The resume "before/after" example and the mock-assessment answers are clearly marked as illustrative, original practice material, and the example interview answer notes that its numbers are illustrative.
 - It does not reproduce any platform's proprietary assessment content.
+
+## 7. December 2026 update (AI chapters)
+
+Verification date: **December 22, 2026**. Full research log: `research/2026-12_AI_JOBS_UPDATE.md` (repository root). Platform data: `shared/ai_platforms.py`.
+
+**Verified from official sources:**
+- Mercor's referral program (20% earnings share since January 14, 2026)
+- Mercor's expiring Instant Offers
+- Mercor's per-project Slack workspaces
+- The CrowdGen → Appen Experts migration
+- RWS TrainAI community rules: free, never asks for payment, official domains rws.com and moravia.com
+- Welo Data's talent-hub model
+- Handshake's pay dashboard, which includes referral pay
+- TELUS Digital's network claims
+
+**Reported by media or third parties (labelled in the text):**
+- Scale AI's restructuring (December 4, 2026)
+- Mercor's security incident and client pauses
+- The Project Dawn pay complaints
+- The $25.9M classification settlements
+- McKinney v. Scale AI
+- Sama's wind-down
+
+**Could not be verified:**
+
+| # | Claim | How the book handles it |
+|---|---|---|
+| A | Official referral terms and amounts for Outlier and DataAnnotation | Written as third-party or contributor reports |
+| B | Links and member counts for Reddit, Discord, Facebook, Telegram, and WhatsApp communities | Not listed; the book gives search methods |
+| C | Contributor counts and popularity rankings | Tiers use a qualitative method; company figures are labelled as claims |
+| D | Sama's wind-down (Wikipedia citing TIME only) | Marked "not independently confirmed" |
+| E | The $25.9M settlement figure (one secondary site) | Marked "reported" |
+| F | Pareto AI, LILT, iMerit, LXT, Defined.ai, Clickworker/UHRS, Uber AI Solutions | October data kept, labelled "not re-checked in Dec" |
+| G | 20/40/60/80-hour task allocations | Illustration only, stated explicitly |

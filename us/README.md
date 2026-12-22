@@ -6,9 +6,11 @@ A research-based career guide and workbook that helps US job seekers (laid-off w
 
 | File | Contents |
 |---|---|
-| `US_REMOTE_JOB_PLAYBOOK.pdf` | The complete ebook (US Letter, clickable contents, PDF bookmarks, live source links): 12 chapters plus 3 appendices |
+| `US_REMOTE_JOB_PLAYBOOK.pdf` | The complete ebook (US Letter, clickable contents, PDF bookmarks, live source links): 14 chapters plus 3 appendices (December 2026 edition: new AI strategy chapter and tiered AI platform directory, Chapters 3–4) |
 | `PLAYBOOK.md` | Editable manuscript, assembled from `manuscript/` |
 | `OPPORTUNITY_DIRECTORY.csv` | 71 platforms/employers: status label, website, application link, roles, requirements, US eligibility, published pay, steps, fees, worker-outcome evidence, challenges, strategies, verification date, and sources |
+| `AI_PLATFORM_DIRECTORY.csv` | 27 AI training platforms in Tier 1–3: website, apply link, categories, requirements, US access, languages, compensation, referrals, process, classification, latest developments, last-verified date, sources (generated from `shared/ai_platforms.py`) |
+| `EDITORIAL_CHANGELOG.md` | December 2026 change log: new and updated sections, corrections, unverifiable claims |
 | `WORKER_SUCCESS_RESEARCH.csv` | 51 documented worker outcomes and data points, each labeled by type, pattern, and strength, with source links |
 | `AI_CAREER_PROMPTS.md` | 21 copy-paste prompts: resume, profile, portfolio, proposals, pricing, the AI Interview Simulator, assessments, networking |
 | `ACTION_WORKBOOK.pdf` / `.md` | Exercises, templates, and 7-day / 30-day trackers |

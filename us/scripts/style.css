@@ -154,3 +154,8 @@ em { color: #334155; }
 .workbook h1 { font-size: 18pt; }
 .workbook .chapter-start { page-break-before: always; }
 .toc-l1.toc-appx { margin-top: 3mm; }
+
+/* Dec 2026: keep long URLs and wide tracker tables inside the page width
+   (otherwise Chromium shrinks the whole document to fit). */
+td, th, .card, .card p, li, p { overflow-wrap: anywhere; }
+table { max-width: 100%; }

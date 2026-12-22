@@ -1,6 +1,6 @@
 # Action Workbook — Remote Work Playbook 2026
 
-Buku kerja pendamping untuk Bab 6. Salin tabel-tabel di sini ke Google Sheets (File → Import, atau tempel langsung), lalu isi setiap hari. Direktori platform yang bisa difilter ada di `REMOTE_WORK_DIRECTORY.csv`. Versi terbaru: `[LIVE DIRECTORY URL]`.
+Buku kerja pendamping untuk Bab 8 (rencana 30 hari) dan Bab 2 (strategi pekerjaan AI). Salin tabel-tabel di sini ke Google Sheets (File → Import, atau tempel langsung), lalu isi setiap hari. Direktori platform yang bisa difilter ada di `REMOTE_WORK_DIRECTORY.csv` dan, khusus platform AI bertingkat, `AI_PLATFORM_DIRECTORY_ID.csv`. Versi terbaru: `[LIVE DIRECTORY URL]`.
 
 ---
 
@@ -108,7 +108,7 @@ Pilih 15 platform dari direktori. Kolom "Dicek ulang di situs resmi" wajib diisi
 
 ---
 
-## 6. Tracker latihan (Bab 4)
+## 6. Tracker latihan (Bab 6)
 
 | Tanggal | Alat (ChatGPT/Gemini/Claude/lainnya) | Mode (Pemula/Profesional/Expert) | Jenis (umum/teknis/evaluasi AI) | Skor rata-rata (1–5) | 3 perbaikan prioritas |
 |---|---|---|---|---|---|
@@ -117,7 +117,7 @@ Pilih 15 platform dari direktori. Kolom "Dicek ulang di situs resmi" wajib diisi
 
 ---
 
-## 7. Tracker networking (Bab 5)
+## 7. Tracker networking (Bab 7)
 
 | Nama | Peran/Perusahaan | Jenis (alumni/recruiter/HM/kontributor/founder/klien) | Sumber | Template (T1–T10) | Tgl kirim | Diterima/balas? | Coffee chat (tgl) | Saran kunci | Follow-up berikutnya |
 |---|---|---|---|---|---|---|---|---|---|
@@ -140,7 +140,7 @@ Pilih 15 platform dari direktori. Kolom "Dicek ulang di situs resmi" wajib diisi
 | | | | | | | | |
 | | | | | | | | |
 
-*Bukan nasihat pajak. Penghasilan dari klien luar negeri tetap wajib dilaporkan. Lihat Bab 6 dan konsultasikan dengan konsultan pajak atau KPP.*
+*Bukan nasihat pajak. Penghasilan dari klien luar negeri tetap wajib dilaporkan. Lihat Bab 8 dan konsultasikan dengan konsultan pajak atau KPP.*
 
 ---
 
@@ -169,7 +169,49 @@ Pilih 15 platform dari direktori. Kolom "Dicek ulang di situs resmi" wajib diisi
 
 ---
 
-## 11. Kartu darurat anti-penipuan
+## 11. Tracker lamaran pekerjaan AI (Bab 2)
+
+Satu baris per petunjuk proyek AI training. Pindahkan status hanya setelah langkahnya selesai. **Status:** Petunjuk → Terverifikasi → Dilamar → Assessment → Onboarding → Aktif → Selesai / Macet / Ditolak.
+
+| Tanggal | Platform · proyek | Sinyal + tanggal | Halaman resmi? | Referral | Versi CV | Tenggat | Status | Tindakan berikutnya |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+
+## 12. Peta keahlian AI (Bab 2, Strategi 5)
+
+Isi sekali, perbarui tiap bulan. Peta ini menentukan listing AI yang Anda bidik dan versi CV yang Anda kirim.
+
+| Item | Jawaban saya | Bukti yang bisa saya tunjukkan |
+|---|---|---|
+| Bidang utama dan lama pengalaman | | |
+| Gelar, lisensi (mis. STR), sertifikasi | | |
+| Bahasa dan level (native / fasih / kerja), termasuk bahasa daerah | | |
+| Bahasa pemrograman yang benar-benar dipakai | | |
+| Pengalaman menulis atau menyunting | | |
+| Ceruk industri (mis. ritel, kesehatan, logistik) | | |
+| Metode pembayaran yang sudah terverifikasi (bank, Payoneer, PayPal) | | |
+| Jam per minggu dan rentang waktu (WIB) | | |
+| Versi CV yang saya simpan (generalis / ahli / bahasa / coding) | | |
+
+## 13. Checklist mingguan pekerjaan AI (Bab 2)
+
+- [ ] Filter email KERJA-AI dan notifikasi ponsel berfungsi
+- [ ] 3+ listing aktif terverifikasi dilamar dengan CV yang disesuaikan
+- [ ] Semua undangan dibalas dalam 24 jam
+- [ ] 1–2 permintaan referral dikirim jika memang cocok
+- [ ] Komunitas dan pencarian tersimpan dicek 4+ hari
+- [ ] Kanal internal dicek setiap hari kerja (jika sudah diterima di suatu platform)
+- [ ] Prompt P19 dijalankan ulang; daftar pantau diperbarui
+- [ ] Berita industri dibaca; risiko platform dicatat
+- [ ] Minimal dua sumber penghasilan aktif atau sedang diproses
+
+---
+
+## 14. Kartu darurat anti-penipuan
 
 Berhenti dan verifikasi bila ada **satu** saja dari tanda berikut:
 - Diminta membayar apa pun (deposit, pelatihan, aktivasi, peralatan)
@@ -177,5 +219,6 @@ Berhenti dan verifikasi bila ada **satu** saja dari tanda berikut:
 - Tugas like/subscribe dengan imbalan tidak masuk akal
 - Ditawari membeli/menyewa akun atau memakai identitas orang lain
 - Diminta OTP/PIN/password
+- "Referral berbayar", "link lowongan premium", atau tawaran mengerjakan assessment untuk Anda
 
 **Lapor:** OJK 157 · WA 081157157157 · konsumen@ojk.go.id / satgaspasti@ojk.go.id · kepolisian setempat.

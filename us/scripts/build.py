@@ -25,12 +25,16 @@ import evidence_data as E  # noqa: E402
 
 BUILD = os.path.join(US, "build")
 MANUSCRIPT = os.path.join(US, "manuscript")
+sys.path.insert(0, os.path.join(os.path.dirname(US), "shared"))
+import ai_platforms  # noqa: E402  (shared tiered AI directory)
 BRAND = "Next Software Academy"
 TITLE = "US Remote Job Playbook"
-SUBTITLE = "Find legitimate remote work, get accepted, and start earning: AI training, freelance marketplaces, and remote jobs"
-EDITION = "October 2026 Edition · Data verified October 22, 2026"
-CHAPTERS = ["00_front.md"] + [f"{i:02d}_ch{i}.md" for i in range(1, 13)] + ["13_appendix.md"]
-CHAPTER_IDS = {f"ch{i}": i for i in range(1, 13)}
+SUBTITLE = "Find legitimate remote work, get accepted, and start earning: AI training jobs first, plus freelance marketplaces and remote jobs"
+EDITION = "December 2026 Edition · AI chapters verified Dec 22, 2026 · other data Oct 22, 2026"
+CHAPTERS = (["00_front.md", "01_ch1.md", "02_ch2.md", "02a_ai_strategy.md", "02b_ai_directory.md"]
+            + [f"{i:02d}_ch{i}.md" for i in range(3, 13)] + ["13_appendix.md"])
+CHAPTER_IDS = {"ch1": 1, "ch2": 2, "ch-ai-strategy": 3, "ch-ai-directory": 4,
+               **{f"ch{i}": i + 2 for i in range(3, 13)}}
 TOC_SKIP_H2 = ("start", "appendix-a", "appendix-b", "appendix-c")
 STATUS_CLASS = {D.APPLY: "badge-apply", D.EXPLORE: "badge-explore",
                 D.CAUTION: "badge-caution", D.UNAVAILABLE: "badge-unavailable"}
@@ -152,6 +156,7 @@ def assemble_markdown(directory, evidence):
     counts = Counter(r["status"] for r in directory)
     md = "\n\n".join(open(os.path.join(MANUSCRIPT, c), encoding="utf-8").read() for c in CHAPTERS)
     md = re.sub(r"\{\{COUNT:(.+?)\}\}", lambda m: str(counts.get(m.group(1), 0)), md)
+    md = ai_platforms.render(md, "en")
     md = md.replace("{{TOTAL}}", str(len(directory)))
     md = md.replace("{{EVCOUNT}}", str(len(evidence)))
     md = md.replace("{{PRIORITY}}", priority_table(directory))
@@ -337,6 +342,7 @@ def main():
     evidence = E.rows_as_dicts()
     write_csv(os.path.join(US, "OPPORTUNITY_DIRECTORY.csv"), D.FIELDS, directory)
     write_csv(os.path.join(US, "WORKER_SUCCESS_RESEARCH.csv"), E.FIELDS, evidence)
+    ai_platforms.write_csv(os.path.join(US, "AI_PLATFORM_DIRECTORY.csv"), "en")
 
     md = assemble_markdown(directory, evidence)
     md_out = os.path.join(US, "PLAYBOOK.md")
@@ -348,7 +354,7 @@ def main():
          (len(evidence), "documented worker outcomes"), ("21", "copy-paste AI career prompts")],
         "AI Training &amp; AI Startups · Freelance Marketplaces · Remote Jobs · AI Resume &amp; Interview Workflows")
     build_pdf(md_out, os.path.join(US, "US_REMOTE_JOB_PLAYBOOK.pdf"), "playbook", "Contents", cover,
-              f"{TITLE} · {BRAND} · October 2026")
+              f"{TITLE} · {BRAND} · December 2026")
 
     wb_src = open(os.path.join(MANUSCRIPT, "workbook.md"), encoding="utf-8").read()
     check_leftovers(wb_src)

@@ -285,21 +285,21 @@ add(platform="RWS TrainAI", category=CAT_A, subcategory="Search evaluation & AI 
     success_strategies="Use as backup; keep records of invoices",
     sources="https://remowork.life/jobs/6ace73548529ebd46a48c7ca/search-engine-evaluator-spanish-united-states | https://breakingeven.online/platforms/rws | https://selfmadesuccess.com/?p=14665")
 
-add(platform="Appen (CrowdGen)", category=CAT_A, subcategory="Crowd AI data", status=CAUTION,
-    website="https://www.appen.com", apply_link="https://crowdgen.com",
+add(platform="Appen Experts (formerly CrowdGen)", category=CAT_A, subcategory="Crowd AI data", status=CAUTION,
+    website="https://www.appen.com", apply_link="https://experts.appen.com",
     roles_and_tasks="Search/social evaluation, annotation, data collection",
     beginner_friendly="Yes",
     requirements="Profile verification; project qualifications",
     us_eligibility="Yes",
     published_pay="Not published centrally; reviews cite $10–20/hr industry averages",
     pay_source="Third-party",
-    application_steps="Register on CrowdGen → verification → apply to projects → qualify",
+    application_steps="Register on Appen Experts (former CrowdGen users set a new password + MFA; migration completed Nov 2026) → verification → apply to projects → qualify",
     payment_and_fees="No fee; bank/PayPal/Payoneer/Airtm",
     worker_outcome_evidence="Indeed reviews (Apr–May 2026): little work available, pay timing issues; lost Google contract in 2024",
     evidence_strength="Medium",
     common_challenges="Low project volume",
     success_strategies="Register as a backup only",
-    sources="https://www.aitrainingjobs.it/appen-crowdgen-review-2026-ai-training-jobs-pay-tasks-reality/ | https://remoteonlineevaluator.com/appen-review-from-a-real-worker/ | https://hk.indeed.com/cmp/Appen/reviews")
+    sources="https://www.aitrainingjobs.it/appen-crowdgen-review-2026-ai-training-jobs-pay-tasks-reality/ | https://remoteonlineevaluator.com/appen-review-from-a-real-worker/ | https://hk.indeed.com/cmp/Appen/reviews | https://app.crowdgen.com/")
 
 add(platform="OneForma (Centific)", category=CAT_A, subcategory="Crowd AI data", status=CAUTION,
     website="https://www.oneforma.com", apply_link="https://www.oneforma.com",

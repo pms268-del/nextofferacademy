@@ -135,3 +135,8 @@ pre code { background: none; padding: 0; font-size: inherit; }
 
 hr { border: 0; border-top: 1px solid var(--line); margin: 5mm 0; }
 em { color: #334155; }
+
+/* Dec 2026: keep long URLs and wide tracker tables inside the page width
+   (otherwise Chromium shrinks the whole document to fit). */
+td, th, .card, .card p, li, p { overflow-wrap: anywhere; }
+table { max-width: 100%; }

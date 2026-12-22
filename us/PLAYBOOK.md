@@ -1,9 +1,9 @@
 ---
 title: "US Remote Job Playbook"
-subtitle: "Find legitimate remote work, get accepted, and start earning: AI training, freelance marketplaces, and remote jobs"
+subtitle: "Find legitimate remote work, get accepted, and start earning: AI training jobs first, plus freelance marketplaces and remote jobs"
 author: "Next Software Academy"
 lang: en-US
-date: "October 2026 Edition · Data verified October 22, 2026"
+date: "December 2026 Edition · AI chapters verified Dec 22, 2026 · other data Oct 22, 2026"
 ---
 
 # Start Here: Your First 90 Minutes {#start .unnumbered}
@@ -11,8 +11,8 @@ date: "October 2026 Edition · Data verified October 22, 2026"
 This playbook is built to be *used*, not just read. If you are out of work, between jobs, graduating, or switching careers, you need three things today: legitimate places to apply, a resume that fits them, and a plan. You will find all three in the first chapter. Everything after it shows you how to get accepted and stay paid.
 
 ::: {.flow}
-1. **Minutes 0–15.** Read Chapter 1 and circle the 3–5 opportunities that match your profile.
-2. **Minutes 15–45.** Run prompts P01–P03 (Chapter 9) on one real job posting to produce a tailored, ATS-readable resume.
+1. **Minutes 0–15.** Read Chapter 1 and circle the 3–5 opportunities that match your profile. If AI training is your main target, read Chapter 3's nine strategies and pick platforms from the tiered directory in Chapter 4.
+2. **Minutes 15–45.** Run prompts P01–P03 (Chapter 11) on one real job posting to produce a tailored, ATS-readable resume.
 3. **Minutes 45–75.** Open the application links and submit your first 2–3 applications. Start with the platforms marked **Apply Now**.
 4. **Minutes 75–90.** Copy the 7-Day Urgent Income tracker from the Action Workbook and schedule tomorrow.
 :::
@@ -31,10 +31,18 @@ Every opportunity in this guide carries one of four labels. A platform earns **A
 ## Three facts to keep in mind
 
 1. **Being accepted is not the same as being paid.** Many AI-training and freelance platforms accept you into a pool and then offer work only when projects open. Worker reports repeatedly describe "empty queues" and long silences after onboarding. Apply to several platforms at once.
-2. **Historical success does not guarantee current availability.** Pay rates, projects, and openings change weekly. Every listing here shows its verification date (**October 22, 2026**). Check the live page before you rely on any number.
+2. **Historical success does not guarantee current availability.** Pay rates, projects, and openings change weekly. Every listing here shows its verification date (**October 22, 2026** for most of the guide; **December 22, 2026** for the AI chapters 3–4). Check the live page before you rely on any number.
 3. **Anecdotes are not promises.** This guide separates *official* facts (what a company publishes) from *individual* experiences (what one worker reported). Individual stories show what is possible and what tends to go wrong. They are not predictions of your result.
 
-> **No legitimate employer or platform will ask you to pay to get a job, buy equipment from them, deposit a check and send money back, or move to WhatsApp or Telegram for "training."** If you see any of these, stop. Chapter 5 shows how to spot and report scams.
+> **No legitimate employer or platform will ask you to pay to get a job, buy equipment from them, deposit a check and send money back, or move to WhatsApp or Telegram for "training."** If you see any of these, stop. Chapter 7 shows how to spot and report scams.
+
+## New in the December 2026 edition
+
+- **AI jobs are now the main focus.** Chapter 3 gives nine application strategies for AI training, AI evaluation, data annotation, human-feedback, and domain-expert work, with templates, two new prompts (P22, P23), a daily and weekly workflow, and a tracker. Chapter 4 is a tiered directory of 27 AI platforms.
+- **December 2026 facts:** CrowdGen is now Appen Experts; Mercor runs a 20% earnings-share referral program and expiring Instant Offers; Mercor's security incident and client pauses; Scale AI's frontier-data restructuring. Details and sources are in Chapters 2–4.
+- **Labels used in the AI chapters:** **VERIFIED** (official or credible-outlet fact with a link), **CONTRIBUTOR REPORT** (one worker's or a group of workers' experience), **INDUSTRY ASSUMPTION** (our reading of market patterns, not proven).
+- **Everything else stays:** freelance marketplaces, remote employers, customer-service and BPO-style work, and job boards remain as alternative income paths.
+- The full change log is in `EDITORIAL_CHANGELOG.md`.
 
 ## Who this playbook is for
 
@@ -46,23 +54,23 @@ Every opportunity in this guide carries one of four labels. A platform earns **A
 
 It is not a get-rich-quick plan, and it will not promise you a job or a specific income. It does not cover relocation, MBA pathways, or general career theory. It covers specific places to apply, what they actually require, what real workers report, and the exact steps, prompts, and templates to move from reading to applying in one sitting.
 
-*Research method: Platforms, pay, eligibility, and application routes were checked through official pages, official job listings, and independent reporting between October 21 and 22, 2026. Worker experiences come from news reporting, review sites (Indeed, Glassdoor, Trustpilot), and community forums. Limits and unresolved items are listed in Appendix C and in `FACT_CHECK.md`.*
+*Research method: Platforms, pay, eligibility, and application routes were checked through official pages, official job listings, and independent reporting between October 21 and 22, 2026; the AI chapters (3–4) were re-checked on December 22, 2026, and December updates are marked in Chapter 2. Worker experiences come from news reporting, review sites (Indeed, Glassdoor, Trustpilot), and community forums. Limits and unresolved items are listed in Appendix C and in `FACT_CHECK.md`.*
 
 
 # The Opportunity Directory: Where to Apply First {#ch1}
 
-> **In this chapter:** the 30 opportunities that currently pass both tests (open US application route + documented worker outcomes), ranked by situation, with direct links. The full directory has 71 entries across three categories, detailed in Chapters 2–4 and Appendix A.
+> **In this chapter:** the 30 opportunities that currently pass both tests (open US application route + documented worker outcomes), ranked by situation, with direct links. The full directory has 71 entries across three categories, detailed in Chapters 2–6 (AI platforms tiered in Chapter 4) and Appendix A.
 
 ## Pick your lane in 60 seconds
 
 ::: {.decision}
 **Answer the first question that is true for you:**
 
-1. **"I need money in the next 1–2 weeks."** → Run three tracks at once. (a) Generalist AI training: DataAnnotation, Outlier, TELUS Digital, Prolific. (b) Paid research studies: UserTesting, Respondent, User Interviews. (c) One freelance service built on a skill you already have (Upwork/Fiverr). Expect small, irregular amounts first. Chapter 12 has the 7-day plan.
+1. **"I need money in the next 1–2 weeks."** → Run three tracks at once. (a) Generalist AI training: DataAnnotation, Outlier, TELUS Digital, Prolific. (b) Paid research studies: UserTesting, Respondent, User Interviews. (c) One freelance service built on a skill you already have (Upwork/Fiverr). Expect small, irregular amounts first. Chapter 14 has the 7-day plan.
 2. **"I have deep professional expertise (law, finance, medicine, engineering, software, teaching, writing, operations)."** → Expert AI training: Mercor, Alignerr, micro1, Turing, Snorkel. Add GLG for paid expert calls. Expert listings commonly pay $40–150/hr, but they are project-based and unpredictable.
 3. **"I am a master's or PhD student or recent graduate in the US."** → Handshake AI Fellowship ($50–125/hr range, official FAQ) plus Mercor and Alignerr.
 4. **"I am an undergraduate or new grad with little experience."** → DataAnnotation, Outlier, Prolific, TELUS for income; Handshake jobs, YC Work at a Startup, and Wellfound for a first career role; Apple At Home Advisor (College Program) and customer-service employers for a W-2 paycheck.
-5. **"I want a stable, salaried remote job."** → Targeted applications on LinkedIn, Indeed, We Work Remotely, Remotive, and Wellfound, combined with referrals (Chapter 11). Plan for a 30–90 day process: the median time to a first offer in one 2025 dataset was 68.5 days.
+5. **"I want a stable, salaried remote job."** → Targeted applications on LinkedIn, Indeed, We Work Remotely, Remotive, and Wellfound, combined with referrals (Chapter 13). Plan for a 30–90 day process: the median time to a first offer in one 2025 dataset was 68.5 days.
 :::
 
 ## The Apply Now list
@@ -125,7 +133,7 @@ The research behind this playbook points to these planning numbers. They come fr
 - **First Fiverr order:** worker reports range from about one week to several weeks, and some sellers get none.
 - **Salaried remote job:** a median of 68.5 days to first offer across 461,000 tracked applications (Huntr, Q2 2025). Remote postings were 8.4% of LinkedIn jobs but drew 42% of applications.
 
-Because no single channel is reliable, the action plan in Chapter 12 runs **income tracks and career tracks at the same time.**
+Because no single channel is reliable, the action plan in Chapter 14 runs **income tracks and career tracks at the same time.**
 
 ::: {.five}
 **Do this now:** Choose 3 Apply Now platforms from the table above that fit your lane.
@@ -177,7 +185,7 @@ Because no single channel is reliable, the action plan in Chapter 12 runs **inco
 | [Mindrift (Toloka)](https://mindrift.ai) | **Explore** | AI trainer writers, STEM/code specialists, journalists, designers | Some (≥1 year professional experience,… | Advertised $15–100+/hr; typical generalist $15–30/hr; listing example $55/hr STEM | Medium |
 | [Welo Data (Welocalize)](https://jobs.lever.co/weloglobal) | **Explore** | Search quality rater, ads rater, translation validation | Yes | Scout Search Quality Rater – English (US): $14.50/hr, W-2 part-time, paid every 2 weeks, 12-month project (Apr 2026 listing) | Medium |
 | [RWS TrainAI](https://jobs.lever.co/rws) | **Explore** | Search engine evaluator, AI data annotator, speech evaluation | Yes | US Search Engine Evaluator listing 'up to $15.8/hr' (Oct 2, 2026); blogs report $15–22/hr | Weak |
-| [Appen (CrowdGen)](https://crowdgen.com) | **Caution** | Search/social evaluation, annotation, data collection | Yes | Not published centrally; reviews cite $10–20/hr industry averages | Medium |
+| [Appen Experts (formerly CrowdGen)](https://experts.appen.com) | **Caution** | Search/social evaluation, annotation, data collection | Yes | Not published centrally; reviews cite $10–20/hr industry averages | Medium |
 | [OneForma (Centific)](https://www.oneforma.com) | **Caution** | Annotation, transcription, data collection | Yes | Reported $7–13/hr equivalent; transcription $0.50–1.25 per audio minute | Medium |
 | [Clickworker / UHRS](https://www.clickworker.com) | **Explore** | Microtasks: categorization, short writing, UHRS search judging | Yes | Effective $2–9/hr typical (third-party) | Medium |
 | [Remotasks](https://outlier.ai) | **Unavailable** | Legacy annotation platform; new sign-ups redirected to Outlier in tests | n/a | n/a | Medium |
@@ -199,6 +207,8 @@ Because no single channel is reliable, the action plan in Chapter 12 runs **inco
 **Evidence.** Indeed reviewers consistently praise weekly pay. News reports put Mercor's 2025 contractor hiring above 30,000. The other side: reviewers report waits of "2 weeks to 6 months," and Business Insider documented contractors whose project ended being offered a similar one at $16/hr. Mercor disputed that report.
 
 **Strategy.** Apply to the narrowest listing that matches your verifiable expertise rather than a generic pool. Before the interview, rehearse a 60-second deep-dive on each major project on your resume, covering what you did, how, and the result, because the AI interviewer probes resume content.
+
+**December 2026 update.** *Official:* Mercor now sends **Instant Offers**, prequalified offers that can arrive without an application when your verified interview, assessments, skills, and availability fit a listing. Every offer has an expiry deadline ([Mercor docs](https://talent.docs.mercor.com/new-releases/instant-offer)). Since January 14, 2026, referrers earn 20% of a referral's work earnings up to a cap ([Mercor docs](https://talent.docs.mercor.com/how-to/referrals)). *Reported:* Mercor's CEO confirmed a security incident on December 17, 2026; Google and Anthropic reportedly paused work, with most projects expected to resume ([IPCRIME](https://www.ipcrime.com/cyber-incident/mercor-ai-training-data-supplier-incident-december-2026/)), and Business Insider reported unpaid contractors on one project ([Startup Fortune summary](https://startupfortune.com/mercor-contractors-on-project-dawn-say-they-werent-paid-and-some-payouts-dropped-to-0/)). Keep a second platform active.
 
 ### DataAnnotation: Apply Now (best documented generalist entry)
 
@@ -246,9 +256,11 @@ Turing's US recruiting page advertises **$50–250/hr** projects at 10–20 hrs/
 
 AI training is not the only way into AI. **YC Work at a Startup** uses one profile that YC-funded founders can browse, and you can also apply directly. **Wellfound** shows salary and equity ranges before you apply and states each startup's "hires remotely from" locations. For new grads and career switchers, these sites lead to real operations, support, sales, and engineering jobs at growing AI companies. Example: **Halluminate** (YC S25) lists full-time San Francisco roles at $150–275K with a paid work-trial process. It recruits contractor finance staff, but has no public contractor application, so it is labeled Explore.
 
+> **New in the December 2026 edition:** the step-by-step application strategy for AI jobs (active projects, referrals, recruiter emails, AI-assisted research, CV tailoring, communities, and internal channels) is in **Chapter 3**. The tiered directory of 27 AI platforms, re-checked December 22, 2026, is in **Chapter 4**. The profiles above are the October 2026 snapshot with December updates where noted.
+
 ## The honest risk picture
 
-- **Generalist work is shrinking relative to expert work.** xAI laid off at least 500 generalist AI tutors in September 2025 while announcing a 10x expansion of specialist tutors. Outlier reviews describe the same shift.
+- **Generalist work is shrinking relative to expert work.** xAI laid off at least 500 generalist AI tutors in September 2025 while announcing a 10x expansion of specialist tutors. Outlier reviews describe the same shift. On December 4, 2026, Scale AI confirmed it had cut dozens of roles on its frontier-data team while saying it still invests in that business ([NewsBytes](https://www.newsbytesapp.com/news/business/scale-ai-lays-off-dozens-of-employees-amid-restructuring/story)).
 - **Rates move.** Project rates are set per project and can change between projects.
 - **You are a 1099 contractor** on nearly all of these platforms. There is no tax withholding and no benefits. Set aside roughly 25–30% for federal and state taxes, and confirm with a tax professional or IRS guidance.
 - **AI use is prohibited** on tasks. Contractors have been removed for using AI tools, Grammarly, or AI translation.
@@ -259,6 +271,1260 @@ AI training is not the only way into AI. **YC Work at a Startup** uses one profi
 **Highest documented pay:** domain-expert listings (Mercor, Alignerr, Handshake for grad students, Turing for developers).
 
 **Biggest risk:** waiting on one platform. Apply to at least three.
+:::
+
+
+# AI Jobs: The Application Strategy {#ch-ai-strategy}
+
+> **In this chapter:** nine strategies for getting into AI training, AI evaluation, data annotation, human-feedback, and domain-expert work, plus a daily and weekly workflow and an application tracker. AI training jobs are hired differently from ordinary jobs. Projects open and close in days. Referrals and recruiter emails matter more than job boards. Your first acceptance is often the door to the next three projects.
+
+## How to read this chapter
+
+Three kinds of statements appear below, and each is labelled:
+
+| Label | Meaning | Example |
+|---|---|---|
+| **VERIFIED** | Published by the platform or reported by a credible outlet, with a link | Mercor's referral terms (official docs) |
+| **CONTRIBUTOR REPORT** | What workers say in reviews, forums, or press interviews. Real, but one person's experience | "Six weeks of silence after the assessment" |
+| **INDUSTRY ASSUMPTION** | Our reading of how the market works, based on patterns across sources. Useful, but not proven | "A project that recruits on social media this week probably has open capacity" |
+
+Nothing here guarantees acceptance, a referral, a project, or any level of earnings. Facts were re-checked on **December 22, 2026**.
+
+## Why AI training hiring works differently
+
+A conventional job opening exists because a team has budget for a person. An AI training project exists because an AI lab needs a specific dataset by a deadline: 5,000 graded chemistry answers, 800 hours of Indonesian speech, a red-team pass on a new model. The data company recruits contributors who fit that dataset, fills the capacity, and stops recruiting. When the dataset is finished, the project ends.
+
+That creates four facts every applicant should know:
+
+1. **Projects open and close fast.** Recruiting can start and stop within days, depending on how quickly the platform fills its target. *(INDUSTRY ASSUMPTION, consistent with contributor reports of projects "filling up" and the project-based structure platforms describe.)*
+2. **An open application page does not mean a project is recruiting.** Several platforms run standing talent pools. Welo Data invites you to a qualification "when a suitable opportunity opens up," and RWS sends project invitations by email after you join (VERIFIED, official pages). You can be accepted into a pool and wait months.
+3. **Platforms keep accepting applications for future demand.** RWS keeps a permanent *Future Opportunities* listing on its job board (VERIFIED). These pages are useful for getting into the pool, but they are not evidence of current work.
+4. **Silence is information.** If weeks pass after you apply with no update, recruitment may have slowed, the project may be paused or full, or you were not selected. DataAnnotation, for example, does not send rejection notices (CONTRIBUTOR REPORT, consistent across reviews). Don't wait on one application. Keep applying elsewhere.
+
+## Strategy 1: Find active projects, not just open application pages
+
+Your goal is to spend your hours on projects that are filling seats **this week**. That means looking for recent recruitment signals.
+
+### The five signals worth looking for
+
+| Signal | What it looks like | Where you see it | Strength |
+|---|---|---|---|
+| **Recent offers** | "Got my offer for [project] yesterday" | Reddit, Discord, X, Threads | Strong if several people say it within 7 days |
+| **Recruiter announcements** | A recruiter posts "We're hiring [domain] experts for a new project" with a link | LinkedIn posts, X | Strong if the link goes to an official domain |
+| **Onboarding chatter** | People asking about a project's onboarding steps or assessment | Reddit, Discord | Medium–strong: people are getting through |
+| **Project-specific referral links** | Contributors sharing a referral link tied to a named listing | LinkedIn, X, Discord | Medium: shows the listing exists; verify it is open |
+| **"More contributors needed"** | Official notice that capacity is expanding | Platform email, dashboard, official social accounts | Strong |
+
+### Search keywords that surface live projects
+
+Use quotes for exact phrases, and sort by **Latest** or **Past week** wherever the platform allows it.
+
+**LinkedIn (Posts tab, sorted by Latest):**
+
+- `"AI trainer" hiring` · `"AI tutor" hiring` · `"we're hiring" "AI training"`
+- `"domain experts" AI project` · `"subject matter experts" "AI training"`
+- `"[your field]" "AI trainer"` (for example `"accountant" "AI trainer"`, `"nurse" "AI training"`)
+- `"[platform name]" "new project"` · `"[platform name]" referral`
+
+**Reddit (search box or Google with `site:reddit.com`):**
+
+- `site:reddit.com "[platform]" offer` and then filter results to the past week
+- `site:reddit.com "[platform]" onboarding` · `"[platform]" "assessment" passed`
+
+**X and Threads (search, Latest tab):**
+
+- `"AI trainer" hiring` · `"[platform]" project` · `"[platform]" referral`
+- On X, add `min_faves:3` to filter out spam and `-giveaway` to cut noise
+
+**Google, past week:** `"AI trainer" OR "AI tutor" "[your field]" remote`, then click **Tools → Past week**.
+
+### Verified opening or social-media rumour?
+
+| Check | Verified active opening | Unconfirmed report |
+|---|---|---|
+| Source | Official careers page, ATS (Greenhouse, Lever, Workable, Ashby), or platform dashboard | A post, screenshot, or forward |
+| Link domain | The platform's own domain or its ATS | Shortened links, lookalike domains, form links |
+| Date | Posting date visible and recent, or you just received an invitation | No date, or older than 2–3 weeks |
+| Corroboration | Several independent people report activity within 7–14 days | One person, or only the poster |
+| Cost | Free to apply | Any fee, deposit, "training kit," or paid "assessment unlock" |
+
+**Rule:** treat social posts as leads, and only treat them as openings once you reach the official listing. If you can't find it on the platform's own site or ATS, don't apply through the post.
+
+## Strategy 2: Leverage referral opportunities
+
+### Two kinds of referral
+
+| | General platform referral | Project-specific referral |
+|---|---|---|
+| **What it is** | A link that sends you to the platform's normal sign-up | A link or recommendation tied to a particular project, role, or expertise requirement |
+| **What it changes** | Usually only attribution: the referrer gets credit if you work | May put your application into the pipeline for that project, where recruiters are actively looking |
+| **Typical form** | Personal link on the homepage or dashboard | Link to a named listing, or a contributor tagging you to a recruiter |
+| **Still required** | Full application, assessments, ID checks | Usually the same: assessments, interviews, eligibility screening |
+
+**VERIFIED example:** Mercor's referral terms say participants may refer candidates "for specific project listings or in general," and since January 14, 2026 referrers earn 20% of a referral's work earnings up to a cap. Payout requires the referred person to complete ID verification. Handshake AI's pay dashboard itemises "referral pay." **CONTRIBUTOR REPORT:** third-party guides describe Alignerr referral bonuses that vary by project, from about $25 to $500. That variation is a sign of project-specific referral campaigns.
+
+**What a referral can and cannot do.** A project referral may increase recruiter visibility, and on some platforms it leads to faster onboarding. It never replaces the assessment, and it is never a job offer. Anyone promising "guaranteed acceptance through my link" is overselling or scamming.
+
+### How to find people already on the project
+
+1. **LinkedIn people search:** `"[platform]" "AI trainer"` or `"[platform]" "[project name]"`, then filter by your field. Many contributors list the platform in their experience section.
+2. **Recruiter posts:** people who comment "Just got onboarded!" under a recruiter's announcement are current contributors.
+3. **Communities (see Strategy 8):** members who share project links usually have referral access.
+4. **Your own network:** ask in alumni groups or professional associations whether anyone does AI training in your field.
+
+### How to ask professionally
+
+Ask for **information first** and the referral second. People refer those who seem likely to pass, because their bonus depends on it.
+
+**Template A: LinkedIn connection note (≤300 characters)**
+
+> Hi [Name], I saw you work on [platform] AI training projects in [field]. I'm a [your role] with [X years] in [specialty] and I'm applying for [listing/project]. Could I ask you two quick questions about the process?
+
+**Template B: follow-up after they accept**
+
+> Thanks for connecting, [Name]. Two quick questions: (1) Is [project/listing] still taking new contributors, as far as you know? (2) If it is, and if you're comfortable, would you be willing to share your referral link for that listing? My background: [one line with the exact match, e.g., "CPA, 6 years in audit, US GAAP"]. Here's my LinkedIn if useful. No pressure at all if not.
+
+**Template C: community post or DM**
+
+> Hi! I'm looking for a referral for [platform]'s [domain] work. I'm a [credential] with [relevant experience]. If you have a project-specific link for [project/listing], I'd appreciate it, and I'm happy to share what I learn from the assessment with the group (no task content, of course).
+
+**Template D: thank-you and update**
+
+> Thanks again for the referral, [Name]. I completed the assessment today. I'll let you know how it goes. If there's anything you wish you'd known before your first week, I'd love to hear it.
+
+### Is it general or project-specific?
+
+- The link names a **specific listing or project ID** → probably project-specific.
+- It goes to the platform's **homepage or generic sign-up** → general.
+- The referrer can tell you the **project's domain, rate range, and assessment format** → likely specific.
+- When in doubt, ask: "Is this tied to a particular listing, or the general sign-up?"
+
+### Legitimate referral or scam?
+
+| Legitimate | Scam signals |
+|---|---|
+| Link points to the platform's own domain or its ATS | Lookalike domain, URL shortener, Google Form, Telegram bot |
+| Free | "Pay $X to get your referral," "buy my course to unlock the link," deposit, "account activation" |
+| Referrer is a visible person with a real profile | Brand-new account, stolen photos, no history |
+| Normal process follows: assessment, ID check, contract | "Skip the assessment," "I'll take the test for you," "send me your ID and login" |
+| Referrer earns only if you work, by platform rules | Referrer wants a cut of your earnings paid to them directly |
+
+**Never share** your login, ID documents, or assessment answers with a referrer. Selling or sharing assessment content breaks platform rules and gets accounts removed.
+
+## Strategy 3: Respond immediately to recruiter emails
+
+After you apply or join a talent pool, your inbox becomes your job board. Platforms send:
+
+- **Project invitations:** "You've been matched to [project]. Accept by [date]."
+- **New role announcements:** listings that match your profile.
+- **Assessment invitations:** often with a time limit.
+- **Onboarding instructions:** ID verification, tax forms, training modules.
+- **Availability confirmations:** "Can you commit 20 hours next week?"
+
+**Why speed matters.** Project capacity is limited, and some offers carry hard deadlines. Mercor's official docs say all offers, including Instant Offers, come with an expiry deadline and cannot be reactivated once it passes (VERIFIED). **INDUSTRY ASSUMPTION:** when a project needs 200 contributors and sends 1,000 invitations, the first qualified responders fill it. Aim to act on any invitation within 24 hours, and within a few hours if you can.
+
+### A 15-minute setup that catches every invitation
+
+1. **One address.** Use the same email on every platform. A dedicated Gmail such as `firstname.lastname.work@` keeps it clean.
+2. **Filters and labels.** Create a Gmail filter: `from:(mercor.com OR outlier.ai OR dataannotation.tech OR appen.com OR rws.com OR welocalize.com OR telusdigital.com OR greenhouse.io OR lever.co OR workable.com OR ashbyhq.com)` → apply label **AI-JOBS**, never send to Spam, mark important. Add a second filter for words like `assessment OR invitation OR onboarding OR "action required" OR offer`.
+3. **Notifications.** Turn on phone notifications for the **AI-JOBS** label only, so you don't get pinged for everything else.
+4. **Platform apps.** If a platform has an app with push notifications (Mercor does), install it.
+5. **Check Spam and Promotions daily** for the first month. Platform emails often land there.
+6. **Deadline tracking.** When an email contains a deadline, add it to your calendar immediately with a reminder 24 hours before, and log it in the tracker at the end of this chapter.
+
+**Reply template (availability check):**
+
+> Hi [Name], thanks for the invitation to [project]. I'm available to start [date] and can commit [X] hours per week, mainly [time window and time zone]. I've completed [assessment/ID step] and I'm ready for onboarding.
+
+## Strategy 4: Use AI to discover active, skill-based opportunities
+
+Job boards show what was posted. An AI assistant with web search can also scan recent posts, compare them to your CV, and rank them by fit. That makes it a research assistant, not a source of truth.
+
+**What to give it:** your CV (or a skills profile: field, years, credentials, languages, location, work authorization, weekly hours). **What to ask for:** relevant AI training roles, recent recruitment evidence, eligibility, a verification date, and a ranked list.
+
+**Use a tool that can browse the web** (for example ChatGPT with search, Claude with web search, Perplexity, or Gemini). A model without browsing will list platforms from memory, and it can't confirm anything is currently open.
+
+#### P22 — AI Job Research Assistant (active projects)
+
+Use an assistant **with web search turned on**. Attach your CV (remove your address and phone number first). The first paragraph is the core prompt; the rest makes the output easy to check.
+
+```
+Act as my AI job research assistant. Analyze my attached CV and identify actively recruiting AI training, AI evaluation, data annotation, and domain expert opportunities that match my qualifications.
+
+Prioritize opportunities with recruitment activity within the past 7–14 days. Search official career pages, recruiter announcements, and recent discussions on LinkedIn, Reddit, and other publicly accessible communities.
+
+For each opportunity, provide the platform, project or role name, required skills, location eligibility, compensation if verified, application link, evidence of recent recruitment activity, and date of verification.
+
+Rank opportunities based on my qualifications and strength of evidence. Do not label an opportunity as actively recruiting solely because its application page is accessible. Clearly identify any information that cannot be verified.
+
+My context: I live in [STATE], USA; work authorization: [e.g., US citizen / permanent resident / F-1 OPT]; languages: [LIST + LEVEL]; available [X] hours per week; minimum acceptable rate: [$/hr].
+
+Output format:
+1. A table sorted by rank with columns: Rank | Platform | Project/role | Fit to my CV (1–5, with reason) | Eligibility for my location | Compensation (verified / reported / unknown) | Official application link | Evidence of recent activity (link + date) | Evidence strength (strong / medium / weak) | Date you verified it.
+2. A separate "Watch list" for platforms with open application pages but no recruitment evidence in the past 14 days.
+3. A list of anything you could not verify, and why.
+Only use links on the platform's own domain or its applicant tracking system (Greenhouse, Lever, Workable, Ashby). Never include listings that ask for payment.
+```
+
+**How to check its answer (5 minutes):**
+
+1. Open every link. Delete any result whose link doesn't load or isn't on the platform's domain or ATS.
+2. Check the "evidence" dates yourself. AI tools sometimes misread dates or cite old posts.
+3. Anything without evidence of activity in the past 14 days goes to a **Watch** list, not **Apply now**.
+4. Re-run the prompt weekly. Results change fast.
+
+## Strategy 5: Customize your CV for every AI job application
+
+AI training recruiters (and AI interviewers like Mercor's or micro1's) look for a direct match between your CV and the project's domain. A generic CV hides the one line that qualifies you.
+
+### Same experience, eight positionings
+
+Take one real background: **"Financial analyst, 5 years, FP&A at a mid-size retailer; bilingual English/Spanish; wrote internal training guides."** Here is how the *same facts* lead the CV for different listings:
+
+| Target listing | Headline | Lead with | Bring forward |
+|---|---|---|---|
+| **Generalist AI trainer** | Analyst & clear technical writer | Writing quality, attention to detail, rubric-like review work | Training guides; error-checking of reports |
+| **Business & management expert** | FP&A analyst, retail operations | Budgeting, forecasting, cross-team decisions | Cases where analysis changed a decision |
+| **Finance & economics expert** | Financial analyst (FP&A), 5 yrs | Modelling, variance analysis, financial statements | Excel/SQL models; accuracy under deadline |
+| **Language specialist** | Bilingual English–Spanish analyst | Native-level Spanish, financial terminology in both languages | Translated materials; bilingual stakeholders |
+| **STEM expert** | Quantitative analyst | Statistics, forecasting methods | Only what is real: e.g., regression models built |
+| **Writing & content evaluation** | Analyst who writes for non-experts | Clarity, structure, editing others' work | Guides written; feedback given on drafts |
+| **Coding specialist** | Analyst with Python/SQL | Scripts and queries actually written | GitHub, automation, data pipelines |
+| **Industry domain expert (retail)** | Retail finance specialist | Retail KPIs, inventory, margin analysis | Industry-specific decisions and metrics |
+
+**Rules:** never add a skill you don't have. If a listing asks for something you lack (say, a CFA), leave it out and apply where your real profile fits. Put the matching keywords in your headline, summary, and first bullet of each role, because recruiters skim.
+
+**Quick bullet rewrite:**
+
+- Generic: *"Prepared monthly reports."*
+- Finance expert version: *"Built monthly variance analysis for 40 stores (budget vs. actual), flagging drivers above 5% for leadership review."*
+- Writing-evaluation version: *"Rewrote monthly finance reports for non-finance managers; cut length by a third while keeping every figure traceable to source."*
+
+#### P23 — Recruiter-View CV Tailor for an AI Training Project
+
+```
+Act as a recruiter for this AI training project. Compare my original CV against the attached job description. Identify relevant skills, experience, and qualifications. Rewrite my CV to emphasize the expertise required for this specific role while maintaining factual accuracy. Optimize its keywords and structure, but do not invent qualifications, certifications, employment history, or technical skills. Highlight any genuine qualification gaps.
+
+Then give me:
+1. A one-line headline and a 2–3 sentence summary written for this listing.
+2. The 5 keywords from the listing that now appear in my CV, and where.
+3. A list of genuine gaps (things the listing asks for that my CV does not show), each marked "real gap" or "I may have this, ask me".
+4. Questions you need me to answer before you can add any metric or detail. Do not guess numbers.
+
+Original CV:
+"""
+[PASTE CV]
+"""
+
+Job description:
+"""
+[PASTE LISTING]
+"""
+```
+
+## Strategy 6: Maximize opportunities after being accepted
+
+An offer starts a short window where speed and quality decide how much work you get.
+
+### Onboarding checklist
+
+- [ ] **Read the offer fully:** rate, pay schedule, payment method, minimum hours, end date, confidentiality, AI-tool rules. Accept before the deadline.
+- [ ] **Identity verification** and required documents (ID, tax form such as W-9 in the US). Use your real legal name everywhere.
+- [ ] **Assessments and training modules:** finish them the same day if possible. On many platforms they are unpaid but gate all paid work.
+- [ ] **Project guidelines:** read the whole document once, then keep it open while working. Most removals trace back to ignored guidelines (CONTRIBUTOR REPORT, consistent across platforms).
+- [ ] **Quality standards:** learn how you are scored (reviewer ratings, audit rates, accuracy thresholds).
+- [ ] **Payment set-up:** link and test the payout method. Match names exactly across platform, bank, and PayPal/Stripe.
+- [ ] **Start promptly** when tasks appear. Early, accurate work tends to be rewarded with more tasks.
+- [ ] **Monitor announcements:** project channels (Slack, Discord, dashboard), available hours, and deadline changes.
+
+### How task allocations can grow
+
+Some projects raise a contributor's permitted hours or task volume based on demand, quality scores, and project policy. **Illustration only:** a project might start new contributors with a cap of about 20 hours per week, raise reliable performers to 40, and open 60–80 hours for top reviewers during a deadline push. These numbers are examples, not a description of any specific platform. Ask your project lead or check the project documentation for the actual rules.
+
+**Balance four things:** speed (tasks per hour), accuracy (reviewer scores), quality (thoughtful, complete answers), and compliance (guidelines, confidentiality, no unauthorised AI tools). Pushing speed at the cost of accuracy is the most common way contributors lose access.
+
+### Projects end
+
+Projects end when the AI lab has the data it needs, when a contract changes, or when a client pauses work. In December 2026, for example, Mercor's CEO confirmed a security incident and some clients reportedly paused projects, with most expected to resume (VERIFIED, multiple outlets). **Never treat today's task volume as permanent income.** Keep at least one other platform active and keep applying while you work.
+
+## Strategy 7: Understand the AI training industry and monitor market developments
+
+### Who pays whom
+
+::: {.flow}
+1. **AI model developers and labs** (for example OpenAI, Google, Anthropic, Meta, xAI) need training and evaluation data for each new model.
+2. **Data service providers** (Scale AI/Outlier, Surge AI/DataAnnotation, Mercor, Turing, Appen, TELUS Digital, RWS, Welocalize and others) win contracts to produce that data.
+3. **Independent contributors** (you) do the tasks through the provider's platform, usually as contractors.
+4. **Quality and review layers** (reviewers, team leads, auditors), often drawn from top contributors, check the work before delivery.
+:::
+
+Some labs also hire directly. xAI posts AI tutor roles on its own careers page (VERIFIED).
+
+### What moves project availability
+
+| Factor | What happens | Recent example |
+|---|---|---|
+| **New model development and launches** | New training and evaluation rounds start before and after launches | INDUSTRY ASSUMPTION |
+| **Changing training needs** | Demand shifts from simple labelling to expert evaluation | Market research (Nov 2026) and press describe spending splitting between routine annotation and high-value expert data |
+| **Client contract changes** | A big client leaving can cut work across a platform | Google ended its Appen contract in 2024 (VERIFIED) |
+| **Project completion** | Work stops when the dataset is done | Common contributor report |
+| **Cancellations or pauses** | Security, legal, or quality problems pause work | Dec 2026: Google and Anthropic reportedly paused Mercor work after a breach |
+| **Budget changes and restructuring** | Teams cut or reorganised | Dec 4, 2026: Scale AI confirmed cuts to its frontier-data team |
+| **Shifts in domain demand** | Some fields heat up while others cool | Press reports more recruiting of doctors, lawyers, and accountants; generalist contributors report less work |
+| **Vendor failure** | A provider shuts down | Nov 2026: Sama reportedly announced it would wind down (per Wikipedia citing TIME; not independently confirmed here) |
+
+### Where to monitor
+
+- **News:** Business Insider and Forbes (both broke 2026 stories on Mercor and Scale AI), Reuters, TechCrunch, The Information (paywalled), Bloomberg. Set a Google Alert for `"AI training" contractors` and for each platform you use.
+- **Company sources:** official blogs and help-center release notes (Mercor's talent docs publish "new releases"), company LinkedIn pages, investor releases (Appen and TELUS publish them).
+- **Recruiter accounts:** follow recruiters and talent leads at your platforms on LinkedIn and X. Search `"[platform]" recruiter` or `"[platform]" "talent"` in people search.
+- **Worker communities:** see Strategy 8. Contributors often notice slowdowns before the press does.
+
+### Turning news into action
+
+- **New funding or a big new client** → that platform will likely recruit. Complete your profile there now. *(INDUSTRY ASSUMPTION)*
+- **Pause, breach, or layoffs** → don't quit, but activate a second platform this week.
+- **Your field is "hot" in the press** → update your CV headline to that field and apply to expert listings.
+- **Diversify:** keep 2–3 platforms active in different tiers, with different client mixes. Never let one project be your only income.
+
+## Strategy 8: Join and actively monitor AI job communities
+
+Timely openings, recruiter updates, and referral links often appear in communities before job boards. This is especially true for project-specific links.
+
+### Where to look and how to search
+
+| Network | How to find relevant groups | Search terms |
+|---|---|---|
+| **Reddit** | Search platform names; communities for major platforms are cited in press and third-party guides (for example the Outlier subreddit, r/outlier_ai). Check activity: posts within the past day | `"[platform]"`, `AI training jobs`, `RLHF jobs`, `WFH AI` |
+| **Discord** | Many platform and project communities run on Discord. Search Discord's server discovery and look for invite links in official help centers | `AI training`, `data annotation`, `remote AI jobs` |
+| **LinkedIn** | Follow platform company pages, recruiters, and hashtags; join groups for AI training or your profession | `#AItraining`, `#RLHF`, `"AI trainer"` |
+| **X (formerly Twitter)** | Follow recruiters and platform accounts; save searches | `"AI trainer" hiring`, `"[platform]" project` |
+| **Threads** | Search keywords; follow active contributors and recruiters | `AI trainer`, `AI training jobs` |
+| **Facebook groups** | Search groups; prefer ones with clear rules and active moderators | `AI training jobs`, `remote AI work`, `[platform] workers` |
+| **Telegram and WhatsApp groups** | Usually found through links shared in the communities above | Join only through a link from someone you can identify |
+
+**Note on links:** our tools can't open Reddit, Discord, Facebook, Telegram, or WhatsApp directly, so we can't verify specific group links or member counts. That is why this section gives search methods rather than a list of group links. Community names change often; check that a group is active before relying on it.
+
+### How to get value instead of noise
+
+- **Turn on notifications** only for 2–3 high-signal groups or channels, and set the rest to digest.
+- **Follow active contributors and recruiters**, not just groups.
+- **Participate:** answer questions you can, share what you learned about a process (never task content), and post your own verified findings. People share referral links with members they recognise.
+- **Keep a lead log:** every time you see a recruitment signal, write the date, platform, project, and link in your tracker.
+
+### Community safety rules
+
+- **Verify before applying:** find the official listing yourself (Strategy 1 table).
+- **No assessment sharing:** never post, sell, or buy assessment questions or answers. It breaks platform rules and gets accounts closed.
+- **No fees:** a "group admin" charging for "verified job links," "premium referrals," or "account rental" is a red flag. Renting or selling accounts violates platform rules and identity laws.
+- **Watch for impersonation:** scammers pose as recruiters for real platforms such as DataAnnotation and demand deposits or "activation" payments (reported in 2026 coverage). Real platforms do not charge you.
+- **Move to private chat carefully:** a stranger who moves you to WhatsApp or Telegram for "training" or "onboarding" is a common scam pattern.
+
+## Strategy 9: Access internal recruitment opportunities after joining an AI platform
+
+Getting into one project often gives you access to a platform's internal channels, where new work is announced before, or instead of, public posting.
+
+### Internal channels you may gain
+
+- **Slack workspaces:** Mercor runs each client project in its own dedicated Slack workspace (VERIFIED, Slack customer story).
+- **Discord communities** for a project or for the platform's contributors.
+- **Contributor portals and dashboards:** new projects, qualifications, and "opportunities" tabs.
+- **Project announcement channels:** guideline changes, hours, deadlines.
+- **Recruitment and opportunity channels:** new listings, internal transfers.
+
+### What these channels announce
+
+- New AI training projects and specialised domain-expert listings
+- Project expansions and calls for more contributors
+- Moves between projects when one ends
+- Additional task allocations and extra hours
+- Project-specific referral campaigns
+- Promotions to quality reviewer, evaluator, or team-lead roles
+
+**Mercor example (VERIFIED):** "Instant Offers" go to people whose verified interview performance, assessments, skills, and availability fit a listing. Mercor says a regularly updated, assessment-complete profile with clear availability is "the single most significant driver" of receiving more of them.
+
+### Habits that keep you first in line
+
+- Check internal channels **every working day** and turn on notifications for recruitment and announcement channels.
+- **Apply directly** to internal listings you qualify for, on the day they appear.
+- **Keep your profile current:** new skills, languages, credentials, availability.
+- **Protect your quality score:** reviewers and leads come from top performers.
+- **Follow multi-project rules:** some platforms limit concurrent projects or require disclosure. Read the policy before you take a second project.
+
+**Don't stop using public boards after acceptance.** Internal channels add opportunities, but access and selection rules vary by platform, and any single platform can slow down.
+
+### Daily internal-opportunity routine (10 minutes)
+
+1. Open the platform dashboard: new projects, qualifications, offers (3 min).
+2. Scan Slack/Discord announcement and opportunity channels (3 min).
+3. Apply to anything that fits; reply to availability requests (3 min).
+4. Log new items in your tracker (1 min).
+
+## The practical application workflow
+
+### The 10 steps
+
+::: {.flow}
+1. **Map your skills.** List your field, years, credentials, languages, coding skills, location, work authorization, and weekly hours (Workbook: AI skills map).
+2. **Research active projects** and recent recruitment signals (Strategies 1, 4, 8).
+3. **Search Tier 1 platforms first,** while watching Tier 2–3 platforms that match your niche (next chapter).
+4. **Find and request legitimate referrals** for active, matching projects (Strategy 2).
+5. **Customize your CV** for each listing (Strategy 5, Prompt P23).
+6. **Submit applications promptly,** ideally within 48 hours of spotting an active signal.
+7. **Monitor recruiter emails** and assessment invitations daily (Strategy 3).
+8. **Complete onboarding** quickly and fully (Strategy 6).
+9. **Start available tasks promptly** while protecting quality.
+10. **Keep monitoring** new opportunities, internal channels, and industry news (Strategies 7–9).
+:::
+
+### Daily routine (30–45 minutes)
+
+| Time | Task |
+|---|---|
+| 5 min | Check the AI-JOBS email label and platform apps; act on invitations and deadlines |
+| 10 min | Scan communities and saved searches (LinkedIn Latest, Reddit past week, X/Threads Latest) |
+| 5 min | Check internal channels on platforms you've joined |
+| 10–20 min | Apply to 1–2 verified active listings with a tailored CV |
+| 5 min | Update the tracker |
+
+### Weekly routine (60–90 minutes, once a week)
+
+- Re-run Prompt P22 and compare the result with last week's.
+- Review the tracker: anything with no response after 14 days moves to **Stalled**. Follow up once if there is a contact, then stop waiting.
+- Read industry news for your platforms (Strategy 7).
+- Update your LinkedIn and platform profiles with any new skill or credential.
+- Decide next week's focus: which 2–3 platforms, which 1–2 niches.
+
+### Weekly checklist
+
+- [ ] At least 3 verified, active listings applied to with tailored CVs
+- [ ] All invitations answered within 24 hours
+- [ ] 1–2 referral requests sent (where a real match exists)
+- [ ] Communities checked at least 4 days this week
+- [ ] Tracker updated; stalled items marked
+- [ ] Industry news read; any platform risk noted
+- [ ] At least two income sources active or in progress (AI platforms, remote jobs, or freelance)
+
+### Sample application tracker
+
+Copy this into Google Sheets. The Action Workbook has a blank version.
+
+| Date | Platform · project | Signal (source, date) | Official page? | Referral | Status | Next action |
+|---|---|---|---|---|---|---|
+| Dec 3 | Mercor · Finance expert, model evaluation | LinkedIn recruiter post, Dec 2 | Yes (work.mercor.com) | Project (from a contributor) | AI interview done Dec 5 | Watch email for the offer and its deadline |
+| Dec 4 | Welo Data · English talent hub | Lever listing, no date | Yes | None | In pool (not an active project) | Wait for invitation |
+| Dec 6 | Outlier · Spanish writing project | Reddit, 3 offer posts this week | Yes (outlier.ai) | General | Screening due Dec 8 | Do screening tonight |
+
+**Extra columns worth adding in your spreadsheet:** domain, CV version sent, date applied, assessment deadline, pay shown on the listing, notes.
+
+**Status values:** Lead → Verified → Applied → Assessment → Onboarding → Active → Ended / Stalled / Rejected.
+
+## Keep your other paths open
+
+AI training work is one income path, not the only one. The following chapters cover freelance marketplaces (Chapter 5), remote employers, customer-service and BPO-style roles, and job boards (Chapter 6). Use them alongside the strategies above, especially when projects slow down.
+
+::: {.five}
+**Where?** Tier 1 platforms first, plus niche Tier 2–3 platforms that match your field (next chapter).
+
+**How do I start?** Set up the email filter (Strategy 3), run Prompt P22 on your CV, and apply to two verified active listings today.
+
+**How do I improve my odds?** Tailor every CV (P23), ask for project-specific referrals politely, and answer invitations within 24 hours.
+
+**Avoid:** waiting on one application, paying anyone for referrals or "job links," and sharing assessment content.
+
+**Next step:** pick your platforms from the tiered directory in the next chapter.
+:::
+
+
+# The AI Training Platform Directory (Tiered) {#ch-ai-directory}
+
+> **In this chapter:** 27 legitimate AI training and data-service platforms in three priority tiers, each with its website, application link, job categories, requirements, geography, languages, compensation (only if verified or clearly labelled), referral availability, application process, classification, latest developments, and the date of last verification. Re-checked **December 22, 2026**.
+
+## Popularity is not the same as your chances
+
+A large platform has more projects overall, but also more applicants and more competition for each seat. Your chances depend on **project–profile fit at the moment you apply**: an open project in your exact field, your language, and your country.
+
+| Question | What answers it |
+|---|---|
+| Is this platform established and legitimate? | Its tier and the sources on its card |
+| Is there work for me **right now**? | Recent recruitment signals (previous chapter, Strategy 1) and an open official listing |
+| Will I be accepted? | Fit with the listing's requirements, plus assessment performance. Nobody can promise this |
+
+**How the tiers were assigned (qualitative method).** No independent source publishes reliable contributor counts or popularity rankings for these platforms, and company figures are marketing claims. So the tiers use four observable indicators, each checked against the cited sources: (1) **public disclosures**: a company statement about network size, funding, or revenue reported by a credible outlet; (2) **recruitment reach**: how many listings, countries, and domains we found in official job boards and aggregators; (3) **industry presence**: press coverage, named AI-lab clients, and years of operation; (4) **diversity of opportunities**: generalist and specialist, language and STEM, beginner and expert. **Tier 1** scores high on most indicators. **Tier 2** is established or fast-growing but narrower (specialist, language-led, or expert-only). **Tier 3** is smaller, newer, or has thin and conflicting public information. A platform's tier says nothing about whether it has a project for *you* right now. A Tier 3 platform with an open project in your exact field beats a Tier 1 platform with an empty queue.
+
+**Tier is not the same as the status label.** Chapter 1's labels (Apply Now, Explore, Caution, Unavailable) rate the *evidence that US workers were accepted and paid*. Tiers rate *market presence and reach*. A platform can be Tier 1 and still carry Caution, as Appen Experts does, because recent worker reports describe low project volume.
+
+**How to use this directory:** start with 2–3 Tier 1 platforms that accept US residents in your field. Add 1–2 Tier 2 platforms that specialise in your domain or language. Keep Tier 3 on a watch list and apply only when you see an active, matching project.
+
+**Compensation rule:** figures are shown only when published by the platform or reported by a cited source, and each is labelled. Pay is set per project and changes often. Check the live listing before you rely on any number. "Not verified" means we found no reliable figure.
+
+**Classification note:** almost all of these platforms engage contributors as independent contractors (1099 in the US), which means no tax withholding and no benefits. Some US rater roles (for example some Welo Data search-quality roles) have been W-2 part-time. Reported: Mercor, Scale AI, and Surge AI agreed in 2026 to pay $25.9 million combined to settle California lawsuits over worker classification, with no court ruling on employee status.
+
+## Tier 1: Established platforms with broad reach (7)
+
+| Platform | Main categories | US access | Referrals | Verified |
+|---|---|---|---|---|
+| [Outlier (Scale AI)](https://outlier.ai/experts/all) | Generalist prompt writing and response rating; coding; STEM and other expert tracks; language and voice evaluation | US: yes. Elsewhere: per project | A referral program is reported by third-party sites; terms not officially published. Check your dashboard | 2026-12-22 |
+| [DataAnnotation (Surge AI)](https://www.dataannotation.tech) | Generalist writing and rating; coding; STEM; professional domains; bilingual tracks | US: yes (reported eligible: US, UK, CA, AU, NZ, IE) | Referral payments exist (contributor reports); amount not published | 2026-12-22 |
+| [Mercor](https://work.mercor.com) | Domain experts (law, finance, medicine, STEM, software), writing, audio, operations, language experts | US: many listings (US/UK/CA common). Check each listing | Official: since Jan 14, 2026 referrers earn 20% of a referral's work earnings up to a cap; referrals can be for a specific listing or general; payout requires ID verification | 2026-12-22 |
+| [TELUS Digital AI Community](https://www.telusdigital.com/careers) | Search and ads rating, content review, data collection, annotation, language tasks | US: per listing (US Content Reviewer listing open to Nov 27, 2026) | Not verified | 2026-12-22 |
+| [Appen Experts (ex-CrowdGen)](https://experts.appen.com) | Annotation, AI evaluation, writing, transcription, search and social-media evaluation, language projects | US: yes, per project | Not verified | 2026-12-22 |
+| [RWS TrainAI](https://jobs.lever.co/rws) | Language data annotation, search evaluation, STEM annotation, data collection | US: per listing (e.g., Language Data Annotator (US)) | Not verified | 2026-12-22 |
+| [Handshake AI (Fellowship / MOVE)](https://joinhandshake.com/fellowship-program) | Academic-domain prompt design and evaluation; generalist AI evaluation; some language roles | US: yes (incl. F-1/OPT, J-1, H-1B holders within visa rules) | Yes: referral pay appears on the official pay dashboard | 2026-12-22 |
+
+::: {.card}
+**Outlier (Scale AI) · Tier 1**
+
+**Website:** <https://outlier.ai> · **Apply:** <https://outlier.ai/experts/all>
+
+**Job categories:** Generalist prompt writing and response rating; coding; STEM and other expert tracks; language and voice evaluation
+
+**Requirements:** Clear writing, strict guideline-following; expert tracks need a degree or proven experience; ID verification
+
+**Geography:** US: yes. Elsewhere: per project
+
+**Languages:** English plus many language projects
+
+**Compensation:** Reported, not official: generalist listings up to ~$15/hr; contributors report $12–30/hr; expert pages advertise more (Oct 2026 data)
+
+**Referrals:** A referral program is reported by third-party sites; terms not officially published. Check your dashboard
+
+**Application & assessment:** Account → choose expertise → skill screening → ID check → unpaid project qualifiers. Weekly pay via PayPal, Airtm or ACH
+
+**Classification:** Independent contractor
+
+**Latest developments:** Dec 4, 2026: Scale confirmed restructuring of its frontier-data team (dozens of roles) and said it still invests in the business. A $12.5M California class settlement (McKinney v. Scale AI) covers Outlier/Remotasks contributors. Empty queues remain the top complaint
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://outlier.ai/blog/your-first-steps-on-outlier-what-to-expect-from-onboarding) · [2](https://www.newsbytesapp.com/news/business/scale-ai-lays-off-dozens-of-employees-amid-restructuring/story) · [3](https://www.aitrainingpay.com/platforms/outlier) · [4](https://builtin.com/job/remote-ai-training-indonesian-writers/2687946)
+:::
+
+::: {.card}
+**DataAnnotation (Surge AI) · Tier 1**
+
+**Website:** <https://www.dataannotation.tech> · **Apply:** <https://www.dataannotation.tech>
+
+**Job categories:** Generalist writing and rating; coding; STEM; professional domains; bilingual tracks
+
+**Requirements:** Excellent written English and careful reasoning; coding track needs real coding skill
+
+**Geography:** US: yes (reported eligible: US, UK, CA, AU, NZ, IE)
+
+**Languages:** English; bilingual tracks for some languages
+
+**Compensation:** Generalist from ~$20+/hr; coding/specialist ~$40+/hr (official FAQ as quoted by reviews). Aggregators show $30–125/hr on listed roles (unverified)
+
+**Referrals:** Referral payments exist (contributor reports); amount not published
+
+**Application & assessment:** One unpaid Starter Assessment (~1 hr, no retake) → silent wait → paid qualifications → projects on dashboard. PayPal
+
+**Classification:** Independent contractor (contract with Surge Labs, Inc.)
+
+**Latest developments:** Work droughts and sudden account closures are the most common 2026 complaints. Reported: Mercor, Scale AI and Surge AI agreed to pay $25.9M combined to settle California classification suits, with no ruling on employee status
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://trainearn.ai/platforms/surge-ai/) · [2](https://www.trustpilot.com/review/www.dataannotation.tech) · [3](https://aitrainer.work/news/ai-training-contractor-status-settlements-2026/) · [4](https://uk.indeed.com/cmp/Dataannotation/about/updates)
+:::
+
+::: {.card}
+**Mercor · Tier 1**
+
+**Website:** <https://mercor.com> · **Apply:** <https://work.mercor.com>
+
+**Job categories:** Domain experts (law, finance, medicine, STEM, software), writing, audio, operations, language experts
+
+**Requirements:** Resume that proves domain expertise; ~20-min AI video interview; ID verification; some roles need degrees or licenses
+
+**Geography:** US: many listings (US/UK/CA common). Check each listing
+
+**Languages:** English plus language-expert listings
+
+**Compensation:** Listings seen: Expert Model Trainer $50–140/hr; Concierge AI Trainer (US) $65–75/hr (Oct 2026)
+
+**Referrals:** Official: since Jan 14, 2026 referrers earn 20% of a referral's work earnings up to a cap; referrals can be for a specific listing or general; payout requires ID verification
+
+**Application & assessment:** Profile → AI interview → assessment → sometimes human call → contract. 'Instant Offers' can arrive without applying and expire. Weekly pay via Stripe to a bank account in your name
+
+**Classification:** Hourly contractor (1099 in the US)
+
+**Latest developments:** Reported Nov 2026: $750M Series D at a $20B valuation. CEO confirmed a security incident on Dec 17, 2026; Google and Anthropic reportedly paused work, with most projects expected to resume. Business Insider (Dec 18) reported unpaid Project Dawn contractors. Each client project runs in its own Slack workspace
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://talent.docs.mercor.com/how-to/referrals) · [2](https://talent.docs.mercor.com/policies/referral-terms-and-conditions) · [3](https://talent.docs.mercor.com/new-releases/instant-offer) · [4](https://talent.docs.mercor.com/policies/supported-countries) · [5](https://slack.com/customer-stories/mercor-story) · [6](https://www.ipcrime.com/cyber-incident/mercor-ai-training-data-supplier-incident-december-2026/) · [7](https://startupfortune.com/mercor-contractors-on-project-dawn-say-they-werent-paid-and-some-payouts-dropped-to-0/)
+:::
+
+::: {.card}
+**TELUS Digital AI Community · Tier 1**
+
+**Website:** <https://www.telusdigital.com> · **Apply:** <https://www.telusdigital.com/careers>
+
+**Job categories:** Search and ads rating, content review, data collection, annotation, language tasks
+
+**Requirements:** Country-specific; language fluency and local knowledge; beginner-friendly listings exist
+
+**Geography:** US: per listing (US Content Reviewer listing open to Nov 27, 2026)
+
+**Languages:** Many languages
+
+**Compensation:** US Content Reviewer est. $14/hr ($0.2333 per task) (Oct 2026 listing)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Apply to a country listing → qualification exam → ID → work as projects open
+
+**Classification:** Varies by country and listing; check the contract
+
+**Latest developments:** May 2026 company release: AI Community of 1M+ contributors (company claim); operations in 35+ countries
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://www.telusdigital.com/about/newsroom/telus-digital-expands-in-asia-and-argentina-to-meet-growing-demand-for-ai-and-cx-solutions) · [2](https://remotejobs.org/remote-jobs/quality-assurance-rater-indonesian-id-jobs-for-humanity)
+:::
+
+::: {.card}
+**Appen Experts (ex-CrowdGen) · Tier 1**
+
+**Website:** <https://www.appen.com> · **Apply:** <https://experts.appen.com>
+
+**Job categories:** Annotation, AI evaluation, writing, transcription, search and social-media evaluation, language projects
+
+**Requirements:** Varies by project; qualification exams; ID verification
+
+**Geography:** US: yes, per project
+
+**Languages:** Many languages
+
+**Compensation:** Not published centrally; varies widely by project
+
+**Referrals:** Not verified
+
+**Application & assessment:** Existing CrowdGen users set a new password and MFA on the new account → apply to projects → exams → work
+
+**Classification:** Independent contractor
+
+**Latest developments:** Nov 2026: CrowdGen migration to Appen Experts completed (second rebrand in ~2 years). Domains reported as experts.appen.com and appenexperts.com; type the address yourself. Appen says it has 1M+ contributors (company claim)
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://app.crowdgen.com/) · [2](https://remowork.life/companies/appen-experts) · [3](https://remotive.com/remote/jobs/marketing/social-media-evaluator-4985979)
+:::
+
+::: {.card}
+**RWS TrainAI · Tier 1**
+
+**Website:** <https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/> · **Apply:** <https://jobs.lever.co/rws>
+
+**Job categories:** Language data annotation, search evaluation, STEM annotation, data collection
+
+**Requirements:** 18+; no experience required for the community; some listings require a STEM master's degree
+
+**Geography:** US: per listing (e.g., Language Data Annotator (US))
+
+**Languages:** Many language variants
+
+**Compensation:** US Search Engine Evaluator 'up to $15.8/hr' (Oct 2, 2026 listing)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Join the community or a listing → email project invitations → training and tests unlock more projects
+
+**Classification:** Freelance / temporary contract
+
+**Latest developments:** Official: joining is free and RWS 'will never ask for any payments'. Genuine emails come from rws.com or moravia.com
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/) · [2](https://community.rws.com/community-hub/resources/rws-services-train-ai-others/trainai/w/faq/6805/recruiting-process) · [3](https://jobs.lever.co/rws/65af587c-729f-4fa4-a477-e22174718378)
+:::
+
+::: {.card}
+**Handshake AI (Fellowship / MOVE) · Tier 1**
+
+**Website:** <https://joinhandshake.com> · **Apply:** <https://joinhandshake.com/fellowship-program>
+
+**Job categories:** Academic-domain prompt design and evaluation; generalist AI evaluation; some language roles
+
+**Requirements:** Academic expertise (grad students, PhDs, professionals); no prior AI experience; valid work authorization
+
+**Geography:** US: yes (incl. F-1/OPT, J-1, H-1B holders within visa rules)
+
+**Languages:** English; some language roles
+
+**Compensation:** Varies by project (hourly, per task, or staged). Official FAQs have cited $30–125/hr; a pay dashboard (from Oct 14, 2026) itemises base pay, incentives and referral pay
+
+**Referrals:** Yes: referral pay appears on the official pay dashboard
+
+**Application & assessment:** Apply → next-steps emails → assessments → competitive project selection
+
+**Classification:** Contractor (fellowship)
+
+**Latest developments:** Reported: Handshake's annualised revenue passed $1B in April 2026 after pivoting to AI data work in 2025
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://support.joinhandshake.com/hc/en-us/articles/31620022060055-Introduction-to-the-MOVE-Program) · [2](https://gradcareers.cornell.edu/opportunities/put-ai-to-the-test-and-get-paid) · [3](https://aitrainer.work/guides/handshake-ai-fellowship-guide) · [4](https://www.thestar.com.my/tech/tech-news/2026/08/08/the-work-of-helping-ai-destroy-work)
+:::
+
+
+## Tier 2: Specialised or fast-growing platforms (12)
+
+| Platform | Main categories | US access | Referrals | Verified |
+|---|---|---|---|---|
+| [Alignerr (Labelbox)](https://job-boards.greenhouse.io/alignerr) | Domain experts and PhDs, English writers, generalists, niche domains (e.g., fashion), transcription | US: yes (US-based pay band on PhD listing) | Project-specific referral bonuses reported ($25 to $500 depending on project and structure); third-party sources, not official terms | 2026-12-22 |
+| [Turing (AGI Advancement)](https://www.turing.com/jobs) | Coding evaluation (SWE-bench style), agentic-coding annotation, STEM, domain experts | US: yes; pay varies by country | Referral-style links are circulated; terms not verified | 2026-12-22 |
+| [micro1](https://jobs.micro1.ai) | Domain experts (healthcare, legal, engineering), software-engineer AI trainers, data annotators | US: yes, per listing | Not verified | 2026-12-22 |
+| [Invisible Technologies (Meridial marketplace)](https://job-boards.greenhouse.io/agency) | AI training generalists, specialists (e.g., litigation), language specialists, video data collection | US: many listings for US residents; some LATAM-only | Not verified | 2026-12-22 |
+| [Welo Data (Welocalize)](https://jobs.lever.co/weloglobal) | Language talent hubs: annotation, search/ad/chatbot evaluation, prompt creation, RLHF, red teaming, search quality rating | US: yes (e.g., AI Trainers Network – English (US)) | Not verified | 2026-12-22 |
+| [OneForma (Centific)](https://www.oneforma.com) | Transcription, speech annotation, translation, localization QA, data collection | US: per project | Not verified | 2026-12-22 |
+| [Mindrift (Toloka)](https://mindrift.ai) | AI tutor and expert tasks, freelance annotation, STEM | Each project carries a country-eligibility tag | Not verified | 2026-12-22 |
+| [Prolific](https://www.prolific.com/participants) | Paid research studies; 'AI Taskers' (top performers); verified domain experts | US: yes | Not verified | 2026-12-22 |
+| [Snorkel AI Expert Community](https://job-boards.greenhouse.io/snorkelai) | STEM reasoning, law, expert quality review, 'AI stumper' question writing | Per listing | Not verified | 2026-12-22 |
+| [Sigma AI](https://sigma.ai) | Linguistic projects, speech analysis, translation, language data | Per listing, often country-specific | Not verified | 2026-12-22 |
+| [DataForce (TransPerfect)](https://www.dataforce.ai) | Image, audio and text annotation; language data collection | Worldwide remote listings exist; some roles on-site in Europe | Not verified | 2026-12-22 |
+| [xAI (AI Tutor)](https://job-boards.greenhouse.io/xai) | Specialist AI tutors (model behavior, 3D, STEM, languages); text, voice and video annotation | US and international listings; check each | Not applicable (direct employer hiring) | 2026-12-22 |
+
+::: {.card}
+**Alignerr (Labelbox) · Tier 2**
+
+**Website:** <https://www.alignerr.com> · **Apply:** <https://job-boards.greenhouse.io/alignerr>
+
+**Job categories:** Domain experts and PhDs, English writers, generalists, niche domains (e.g., fashion), transcription
+
+**Requirements:** Exact match to the listed expertise; AI interview; assessment
+
+**Geography:** US: yes (US-based pay band on PhD listing)
+
+**Languages:** Mostly English
+
+**Compensation:** AI Trainer (PhD): $30–150/hr for US-based (official listing, Oct 2026)
+
+**Referrals:** Project-specific referral bonuses reported ($25 to $500 depending on project and structure); third-party sources, not official terms
+
+**Application & assessment:** Greenhouse application → AI interview → assessment → onboarding
+
+**Classification:** Contractor
+
+**Latest developments:** A BBB complaint describes small referral payouts ($25 each). Keep records of hours and task IDs
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://job-boards.greenhouse.io/alignerr) · [2](https://aitrainer.work/guides/alignerr-active-projects-may-2026) · [3](https://www.bbb.org/us/ca/san-francisco/profile/artificial-intelligence/alignerr-1116-975409/complaints)
+:::
+
+::: {.card}
+**Turing (AGI Advancement) · Tier 2**
+
+**Website:** <https://www.turing.com> · **Apply:** <https://www.turing.com/jobs>
+
+**Job categories:** Coding evaluation (SWE-bench style), agentic-coding annotation, STEM, domain experts
+
+**Requirements:** Strong coding (Python, Java, JavaScript, Git); familiarity with coding agents for some roles
+
+**Geography:** US: yes; pay varies by country
+
+**Languages:** English
+
+**Compensation:** Recruiting page $50–250/hr; listings $25–55/hr (LLM trainer) to $200–300/hr (senior, US) (Oct 2026)
+
+**Referrals:** Referral-style links are circulated; terms not verified
+
+**Application & assessment:** Profile → coding assessments and vetting → project match
+
+**Classification:** Contractor (some listings say full-time remote)
+
+**Latest developments:** Third-party guide (Jun 2026): Turing is recruiting more domain experts (e.g., doctors, CPAs) alongside coders
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://www.turing.com/advance) · [2](https://job-boards.greenhouse.io/turing/jobs/5703798004) · [3](https://aitrainer.work/guides/turing-ai-training-review/)
+:::
+
+::: {.card}
+**micro1 · Tier 2**
+
+**Website:** <https://www.micro1.ai> · **Apply:** <https://jobs.micro1.ai>
+
+**Job categories:** Domain experts (healthcare, legal, engineering), software-engineer AI trainers, data annotators
+
+**Requirements:** AI interview ('Zara') testing domain knowledge and communication; sometimes a technical task
+
+**Geography:** US: yes, per listing
+
+**Languages:** English
+
+**Compensation:** Official portal (Oct 2026): AI Trainer & Data Annotator $20–98/hr; Software Engineer AI Trainer $30–80/hr
+
+**Referrals:** Not verified
+
+**Application & assessment:** Apply → Zara AI interview (~1 hr reported) → match to paid projects. Long queues are the common complaint
+
+**Classification:** Contractor
+
+**Latest developments:** Company claim: hired 1,400+ specialised experts in one month (vendor case study, not independently verified)
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://www.micro1.ai/case-study/micro1) · [2](https://www.straight.com/advisor/micro1-review/) · [3](https://www.glassdoor.com.au/Interview/Micro1-Interview-E7558526-RVW104871364.htm)
+:::
+
+::: {.card}
+**Invisible Technologies (Meridial marketplace) · Tier 2**
+
+**Website:** <https://www.invisible.co> · **Apply:** <https://job-boards.greenhouse.io/agency>
+
+**Job categories:** AI training generalists, specialists (e.g., litigation), language specialists, video data collection
+
+**Requirements:** Varies; own equipment; no visa sponsorship
+
+**Geography:** US: many listings for US residents; some LATAM-only
+
+**Languages:** English plus language-specialist listings
+
+**Compensation:** Listings: $20/hr generalist; $50–75/hr litigation specialist (2026)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Apply to a Meridial listing → assessment → project onboarding
+
+**Classification:** Contractor, no benefits
+
+**Latest developments:** Mar 2026: agreed to acquire WeCP to strengthen expert validation
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://job-boards.greenhouse.io/agency/jobs/4864010101) · [2](https://simplify.jobs/p/d499b3a6-33e5-437d-81b6-7865a521fb5c/AI-Training-Generalist) · [3](https://job-boards.eu.greenhouse.io/invisibletech/jobs/4832490101)
+:::
+
+::: {.card}
+**Welo Data (Welocalize) · Tier 2**
+
+**Website:** <https://www.welocalize.com> · **Apply:** <https://jobs.lever.co/weloglobal>
+
+**Job categories:** Language talent hubs: annotation, search/ad/chatbot evaluation, prompt creation, RLHF, red teaming, search quality rating
+
+**Requirements:** Native or near-native target language plus English
+
+**Geography:** US: yes (e.g., AI Trainers Network – English (US))
+
+**Languages:** Dozens of languages
+
+**Compensation:** Scout Search Quality Rater – English (US): $14.50/hr, W-2 part-time (Oct 2026 data)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Join a language talent hub → invitation to a short qualification (training, assessments, onboarding)
+
+**Classification:** Freelance; some US rater roles are W-2 part-time
+
+**Latest developments:** Talent hubs act as standing talent pools: joining one is not the same as an active project
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://jobs.lever.co/weloglobal/b8146850-c5c7-45d9-ad5a-93d20b88c2a0) · [2](https://jobs.lever.co/weloglobal/22a55dc7-ddd8-4448-9c85-8203eac4b60d) · [3](https://jobs.lever.co/weloglobal/7fb8b7be-2f14-4587-b11f-3019be8f87a2)
+:::
+
+::: {.card}
+**OneForma (Centific) · Tier 2**
+
+**Website:** <https://www.oneforma.com> · **Apply:** <https://www.oneforma.com>
+
+**Job categories:** Transcription, speech annotation, translation, localization QA, data collection
+
+**Requirements:** Language skills; project qualification tests
+
+**Geography:** US: per project
+
+**Languages:** Many languages
+
+**Compensation:** Reported $7–13/hr equivalent; transcription $0.50–1.25 per audio minute (Oct 2026 data)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Profile → apply to a project → qualification → work. Some roles go through Centific's Workday portal
+
+**Classification:** Freelance contractor
+
+**Latest developments:** Long-form audio transcription project advertised Jul 2026 (aggregator)
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://www.oneforma.com/) · [2](https://www.leadnear.com/jobs/localization-qa-tester-indonesian-28312449) · [3](https://remowork.life/blog/oneforma-review-is-it-legit-pay-rates-and-how-it-works)
+:::
+
+::: {.card}
+**Mindrift (Toloka) · Tier 2**
+
+**Website:** <https://mindrift.ai> · **Apply:** <https://mindrift.ai>
+
+**Job categories:** AI tutor and expert tasks, freelance annotation, STEM
+
+**Requirements:** Project-specific; ID check before paid work
+
+**Geography:** Each project carries a country-eligibility tag
+
+**Languages:** English plus language projects
+
+**Compensation:** Project-specific. One posting: 'up to $9/hr equivalent'; third-party claims of $15–100+/hr are unverified
+
+**Referrals:** Not verified
+
+**Application & assessment:** Apply to a project → qualification → ID check → tasks while the project is active. Tipalti payouts
+
+**Classification:** Freelance
+
+**Latest developments:** Tasks exist only while a project is active; Toloka's contributor work has reportedly moved to Mindrift
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://jobs.workable.com/jobs/cef0d5bf-9146-4ecd-8f86-7a476b872d3b.md) · [2](https://app.cyberyozh.com/blog/mindrift-ai-freelancing-guide/)
+:::
+
+::: {.card}
+**Prolific · Tier 2**
+
+**Website:** <https://www.prolific.com> · **Apply:** <https://www.prolific.com/participants>
+
+**Job categories:** Paid research studies; 'AI Taskers' (top performers); verified domain experts
+
+**Requirements:** Join the participant pool (waitlists common); AI Taskers are selected from top performers and tested
+
+**Geography:** US: yes
+
+**Languages:** 80+ languages claimed
+
+**Compensation:** Researchers must pay at least $8/hr; Prolific recommends $12/hr (official)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Sign up → waitlist → studies appear on dashboard; AI tasker invitations for strong performers
+
+**Classification:** Participant (not an employee)
+
+**Latest developments:** Company claim: 200k+ verified AI taskers in 40+ countries
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://www.prolific.com/ai-taskers) · [2](https://participant-help.prolific.com/en/article/628d72) · [3](https://sacra.com/research/prolific)
+:::
+
+::: {.card}
+**Snorkel AI Expert Community · Tier 2**
+
+**Website:** <https://snorkel.ai/expert-community/> · **Apply:** <https://job-boards.greenhouse.io/snorkelai>
+
+**Job categories:** STEM reasoning, law, expert quality review, 'AI stumper' question writing
+
+**Requirements:** Advanced domain expertise; some roles expect a predictable 20–30 hrs/week schedule
+
+**Geography:** Per listing
+
+**Languages:** English
+
+**Compensation:** Per task: e.g., $100 per accepted 'AI Stumper' with a daily cap; $10–100 per high-quality task (law listing)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Greenhouse application → screening → contract
+
+**Classification:** Contract
+
+**Latest developments:** Posting dates were not visible in search results; confirm each listing is open
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://job-boards.greenhouse.io/snorkelai/jobs/5387938004) · [2](https://builtin.com/job/expert-contributor-law-and-legal-contract/4531758)
+:::
+
+::: {.card}
+**Sigma AI · Tier 2**
+
+**Website:** <https://sigma.ai> · **Apply:** <https://sigma.ai>
+
+**Job categories:** Linguistic projects, speech analysis, translation, language data
+
+**Requirements:** Native language skills plus English
+
+**Geography:** Per listing, often country-specific
+
+**Languages:** Many languages
+
+**Compensation:** Not verified
+
+**Referrals:** Not verified
+
+**Application & assessment:** Apply to a project listing → language test → contract
+
+**Classification:** Contract
+
+**Latest developments:** ~73 open roles on one aggregator, dated into Nov 2026
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://remowork.life/companies/sigma-ai/jobs?page=1) · [2](https://jobgether.com/remote-jobs/company-sigmaai)
+:::
+
+::: {.card}
+**DataForce (TransPerfect) · Tier 2**
+
+**Website:** <https://www.dataforce.ai> · **Apply:** <https://www.dataforce.ai>
+
+**Job categories:** Image, audio and text annotation; language data collection
+
+**Requirements:** Join the DataForce community; project tests
+
+**Geography:** Worldwide remote listings exist; some roles on-site in Europe
+
+**Languages:** Many languages
+
+**Compensation:** $15–30/hr on a May 2026 worldwide annotator listing (aggregator)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Community sign-up → project match → tests
+
+**Classification:** Contract
+
+**Latest developments:** Check the work location on every listing
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://alignlist.com/jobs/transperfect-ai-data-annotator) · [2](https://www.dataforce.ai/platform)
+:::
+
+::: {.card}
+**xAI (AI Tutor) · Tier 2**
+
+**Website:** <https://x.ai> · **Apply:** <https://job-boards.greenhouse.io/xai>
+
+**Job categories:** Specialist AI tutors (model behavior, 3D, STEM, languages); text, voice and video annotation
+
+**Requirements:** Higher entry bar than most platforms; specialist experience
+
+**Geography:** US and international listings; check each
+
+**Languages:** English plus language-tutor listings
+
+**Compensation:** Listings: $50–70/hr model behavior tutor; $60–100/hr 3D tutor (2026)
+
+**Referrals:** Not applicable (direct employer hiring)
+
+**Application & assessment:** Greenhouse application → assessment → interview
+
+**Classification:** Varies by listing; work is done for hire and owned by xAI
+
+**Latest developments:** A single AI lab hiring directly, so openings depend on one company's plans
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://job-boards.greenhouse.io/xai/jobs/5040344007) · [2](https://selfmadesuccess.com/xai-tutor-review/)
+:::
+
+
+## Tier 3: Smaller or niche platforms worth monitoring (8)
+
+| Platform | Main categories | US access | Referrals | Verified |
+|---|---|---|---|---|
+| [Rex.zone (RemoExperts)](https://rex.zone) | Subject-matter expert training, evaluation and annotation | Not verified | Not verified | 2026-12-22 |
+| [Pareto AI](https://pareto.ai) | Expert AI training (e.g., licensed lawyers) | Not verified | Not verified | 2026-10-22 |
+| [LILT](https://lilt.com) | Translation and AI-assisted linguistic work | Per listing | Not verified | 2026-10-22 |
+| [iMerit](https://imerit.net) | Video and image annotation; language experts | Per listing | Not verified | 2026-10-22 |
+| [LXT](https://www.lxt.ai) | Speech recording and language data collection | Per project | Not verified | 2026-10-22 |
+| [Defined.ai (Neevo)](https://defined.ai) | Micro-tasks: speech, text and image data | Not verified | Not verified | 2026-10-22 |
+| [Clickworker / UHRS](https://www.clickworker.com) | Micro-tasks, search rating via UHRS | Not verified per country | Not verified | 2026-10-22 |
+| [Uber AI Solutions](https://www.uber.com/us/en/ai-solutions/) | Data labelling and AI tasks via Uber's gig platform | Not verified | Not verified | 2026-10-22 |
+
+::: {.card}
+**Rex.zone (RemoExperts) · Tier 3**
+
+**Website:** <https://rex.zone> · **Apply:** <https://rex.zone>
+
+**Job categories:** Subject-matter expert training, evaluation and annotation
+
+**Requirements:** Profile plus domain assessments
+
+**Geography:** Not verified
+
+**Languages:** Not verified
+
+**Compensation:** Inconsistent: $25–45/hr headline in one review; $60–140/hr on a legal listing in another
+
+**Referrals:** Not verified
+
+**Application & assessment:** Profile → assessments → campaign-based matching; expect dry periods
+
+**Classification:** Independent contractor (reported)
+
+**Latest developments:** Founding year and headquarters differ across sources
+
+**Last verified:** 2026-12-22 · **Sources:** [1](https://selfmadesuccess.com/remoexperts-review/) · [2](https://aitrainer.work/platforms/rex)
+:::
+
+::: {.card}
+**Pareto AI · Tier 3**
+
+**Website:** <https://pareto.ai> · **Apply:** <https://pareto.ai>
+
+**Job categories:** Expert AI training (e.g., licensed lawyers)
+
+**Requirements:** Professional licence for expert roles
+
+**Geography:** Not verified
+
+**Languages:** English
+
+**Compensation:** Not verified
+
+**Referrals:** Not verified
+
+**Application & assessment:** Listing application
+
+**Classification:** Not verified
+
+**Latest developments:** No fresh information found in Dec 2026
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://pareto.ai) · [2](https://jobs.macventurecapital.com/companies/pareto/jobs/38967539-licensed-lawyers-ai-training-fully-remote)
+:::
+
+::: {.card}
+**LILT · Tier 3**
+
+**Website:** <https://lilt.com> · **Apply:** <https://lilt.com>
+
+**Job categories:** Translation and AI-assisted linguistic work
+
+**Requirements:** Professional translation skills
+
+**Geography:** Per listing
+
+**Languages:** Many language pairs
+
+**Compensation:** Not verified
+
+**Referrals:** Not verified
+
+**Application & assessment:** Linguist application → test
+
+**Classification:** Freelance
+
+**Latest developments:** Not re-checked in Dec 2026
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://careers.redpoint.com/companies/lilt/jobs/63046305-indonesian-linguists-needed)
+:::
+
+::: {.card}
+**iMerit · Tier 3**
+
+**Website:** <https://imerit.net> · **Apply:** <https://imerit.net>
+
+**Job categories:** Video and image annotation; language experts
+
+**Requirements:** Per listing
+
+**Geography:** Per listing
+
+**Languages:** Including Southeast Asian languages
+
+**Compensation:** SE Asian language listings from $5/hr (aggregator, Oct 2026)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Listing application
+
+**Classification:** Not verified
+
+**Latest developments:** Not re-checked in Dec 2026
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://weworkremotely.com/remote-jobs/imerit-video-data-annotator)
+:::
+
+::: {.card}
+**LXT · Tier 3**
+
+**Website:** <https://www.lxt.ai> · **Apply:** <https://www.lxt.ai>
+
+**Job categories:** Speech recording and language data collection
+
+**Requirements:** Native speaker; recording equipment
+
+**Geography:** Per project
+
+**Languages:** Many languages
+
+**Compensation:** Not verified
+
+**Referrals:** Not verified
+
+**Application & assessment:** Project sign-up
+
+**Classification:** Not verified
+
+**Latest developments:** Not re-checked in Dec 2026
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://dailyremote.com/remote-company/lxt)
+:::
+
+::: {.card}
+**Defined.ai (Neevo) · Tier 3**
+
+**Website:** <https://defined.ai> · **Apply:** <https://defined.ai>
+
+**Job categories:** Micro-tasks: speech, text and image data
+
+**Requirements:** App sign-up
+
+**Geography:** Not verified
+
+**Languages:** Many languages
+
+**Compensation:** Per task; not verified
+
+**Referrals:** Not verified
+
+**Application & assessment:** App → tasks
+
+**Classification:** Not verified
+
+**Latest developments:** Not re-checked in Dec 2026
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://defined.ai/press-room/definedcrowd-launches-neevo-app)
+:::
+
+::: {.card}
+**Clickworker / UHRS · Tier 3**
+
+**Website:** <https://www.clickworker.com> · **Apply:** <https://www.clickworker.com>
+
+**Job categories:** Micro-tasks, search rating via UHRS
+
+**Requirements:** Assessments per task type
+
+**Geography:** Not verified per country
+
+**Languages:** Many languages
+
+**Compensation:** Effective $2–9/hr typical (third-party)
+
+**Referrals:** Not verified
+
+**Application & assessment:** Sign up → assessments → tasks
+
+**Classification:** Freelance
+
+**Latest developments:** Low pay; useful only as a filler
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://support-workplace.clickworker.com/support/solutions/articles/80000671469)
+:::
+
+::: {.card}
+**Uber AI Solutions · Tier 3**
+
+**Website:** <https://www.uber.com/us/en/ai-solutions/> · **Apply:** <https://www.uber.com/us/en/ai-solutions/>
+
+**Job categories:** Data labelling and AI tasks via Uber's gig platform
+
+**Requirements:** Not verified
+
+**Geography:** Not verified
+
+**Languages:** Not verified
+
+**Compensation:** Not verified
+
+**Referrals:** Not verified
+
+**Application & assessment:** Not verified
+
+**Classification:** Not verified
+
+**Latest developments:** Not re-checked in Dec 2026
+
+**Last verified:** 2026-10-22 (not re-checked in Dec) · **Sources:** [1](https://techcrunch.com/2024/11/26/uber-is-building-a-fleet-of-gig-workers-to-label-data-for-ai-models)
+:::
+
+
+## Closed or renamed
+
+- **Remotasks** (Scale AI): no longer accepting US sign-ups; Scale's LLM work runs through Outlier.
+- **CrowdGen** → now **Appen Experts** (November 2026). Old crowdgen.com links redirect.
+- **Toloka** contributor work → reportedly moved to **Mindrift**.
+
+The full table is also available as `AI_PLATFORM_DIRECTORY.csv`, which you can sort and filter in a spreadsheet.
+
+::: {.five}
+**Where?** 2–3 Tier 1 platforms open to US residents, plus 1–2 Tier 2 specialists in your field.
+
+**How do I start?** Open each application link, complete the profile fully, and take any assessment when rested.
+
+**How do I improve my odds?** Apply where your verifiable expertise matches the listing exactly, and watch for active-project signals.
+
+**Avoid:** judging by popularity alone, quoting pay from social posts, and any platform or "recruiter" that asks you for money.
+
+**Next step:** compare other income paths in the next two chapters.
 :::
 
 
@@ -321,7 +1587,7 @@ AI training is not the only way into AI. **YC Work at a Startup** uses one profi
 
 **Evidence of outcomes.** Upwork Community members report "about 2 months to land my first client, and 3 weeks after that to land my next." Others sent proposals "for 6 months" before a first job, and several turned things around only after changing their profile and niche. Upwork's own collection of Reddit stories quotes a freelancer who made a profile in July and landed a first client in October. A self-reported case describes a 22-year-old barista with no freelance history hired six days after his first proposals. The author sells a course, so treat it as possible, not typical. A moderator notes that identity verification often comes *after* the first contract, so don't wait for it.
 
-**What separates winners (pattern across reports):** (1) a niche title instead of "virtual assistant / writer / designer"; (2) 2–3 portfolio samples that look like the client's problem; (3) applying within hours of a post; (4) short, specific proposals whose first line restates the client's goal; (5) small first jobs to earn reviews. Chapter 8 covers each step.
+**What separates winners (pattern across reports):** (1) a niche title instead of "virtual assistant / writer / designer"; (2) 2–3 portfolio samples that look like the client's problem; (3) applying within hours of a post; (4) short, specific proposals whose first line restates the client's goal; (5) small first jobs to earn reviews. Chapter 10 covers each step.
 
 ### Fiverr: Apply Now
 
@@ -472,7 +1738,7 @@ These pay quickly and need no experience, but volume is unpredictable. Testers r
 | **FlexJobs** (Caution) | Hand-screened listings | $2.95 trial that auto-renews (~$23.95 every 4 weeks reported) |
 | **USAJOBS** (Caution) | Federal roles | Free, but the January 2025 executive order ended most federal remote work |
 
-**Board strategy.** Remote postings attract a disproportionate share of applicants: 8.4% of LinkedIn postings drew 42% of applications. Use the "past 24 hours" filter, apply early, then contact someone on the hiring team (Chapter 11). A posting that is two weeks old has usually received hundreds of applications.
+**Board strategy.** Remote postings attract a disproportionate share of applicants: 8.4% of LinkedIn postings drew 42% of applications. Use the "past 24 hours" filter, apply early, then contact someone on the hiring team (Chapter 13). A posting that is two weeks old has usually received hundreds of applications.
 
 ## Free public help for laid-off workers
 
@@ -528,7 +1794,7 @@ Stop if **any** of these is true:
 
 ## Risks on legitimate platforms
 
-Real platforms carry real risks too. From the evidence in Chapter 6:
+Real platforms carry real risks too. From the evidence in Chapter 8:
 
 - **No work after acceptance.** Empty queues on Outlier, project droughts on DataAnnotation and Mindrift, long silences at Mercor.
 - **Rate cuts between projects.** Business Insider documented cuts at Outlier (from $50 to $15/hr) and on a Mercor follow-on project ($16/hr).
@@ -920,7 +2186,7 @@ Host the portfolio on **Contra** (free), Upwork's portfolio section, Behance/Dri
 2. **Fresh job posts.** On Upwork, filter for posts from the **last 24 hours**, *payment verified*, and budgets that match your offer. Early proposals get read. Older posts are buried.
 3. **Small, low-risk first jobs.** A $50–150 fixed-price task with a fast turnaround builds the first review. Some freelancers deliberately accept a lower first rate to earn reviews. Decide your floor in advance.
 4. **Fiverr inquiries.** Reply within an hour. Response time affects visibility and conversion.
-5. **Direct outreach.** Find 10 small businesses in your niche with a visible, fixable problem (a broken booking link, no email newsletter). Send a short note with one specific fix (template in Chapter 11).
+5. **Direct outreach.** Find 10 small businesses in your niche with a visible, fixable problem (a broken booking link, no email newsletter). Send a short note with one specific fix (template in Chapter 13).
 
 ### The proposal formula (Upwork)
 
@@ -1267,7 +2533,7 @@ Also in the library: **P05** (career-switcher translator), **P06** (new-grad res
 | Resume document | Google Docs, Microsoft Word (free web version) | Export to PDF as above |
 | Keyword comparison | P01/P02 prompts; freemium resume-scan tools | Free tiers are typically limited to a few scans |
 | Portfolio | Contra, Behance, GitHub, Google Drive | Free |
-| Interview practice | Google Interview Warmup (free, US), Yoodli (free tier/university access) | See Chapter 10 |
+| Interview practice | Google Interview Warmup (free, US), Yoodli (free tier/university access) | See Chapter 12 |
 | Job tracking | Google Sheets / the Action Workbook tracker | Free |
 
 ::: {.five}
@@ -1458,7 +2724,7 @@ Ask me 2 questions per story to get real details. Then write each story in 120�
 
 # LinkedIn & Networking That Leads to Real Openings {#ch11}
 
-> **In this chapter:** how to find the recruiters, hiring managers, alumni, founders, and employees connected to the jobs you want; how to reach out, hold coffee chats, and ask for referrals without being awkward; and how to follow up. It includes 17 copy-ready templates and a 7-day networking plan. Remote roles are heavily contested (8.4% of LinkedIn postings drew 42% of applications), and the documented successes in Chapter 6 lean on networks and recruiter contact.
+> **In this chapter:** how to find the recruiters, hiring managers, alumni, founders, and employees connected to the jobs you want; how to reach out, hold coffee chats, and ask for referrals without being awkward; and how to follow up. It includes 17 copy-ready templates and a 7-day networking plan. Remote roles are heavily contested (8.4% of LinkedIn postings drew 42% of applications), and the documented successes in Chapter 8 lean on networks and recruiter contact.
 
 ## Step 1: Make your profile searchable (60 minutes, once)
 
@@ -1610,7 +2876,7 @@ For each high-priority posting:
 
 | Day | Action |
 |---|---|
-| **0** | Apply (tailored, Chapter 9). Send T1 to the recruiter and T3 to the hiring manager. |
+| **0** | Apply (tailored, Chapter 11). Send T1 to the recruiter and T3 to the hiring manager. |
 | **1–2** | Message 1–2 people in the role (T5) or alumni at the company (T6). |
 | **5–7** | Follow up once (T14) if there's no reply. |
 | **After a chat** | Ask for a referral (T8) if appropriate. |
@@ -1662,7 +2928,7 @@ For each high-priority posting:
 |---|---|---|---|
 | **1** | Generalist AI training + studies | Apply: **DataAnnotation** (take Starter Assessment when rested), **Outlier** (complete onboarding), **Prolific**, **UserTesting**. Verify ID where asked. | 4 accounts created; DataAnnotation assessment scheduled or done |
 | **2** | Expert or W-2 route | *Professionals:* apply to 2–3 **Mercor** listings in your field (practice interview first), **Alignerr**, **micro1**; create a **GLG** profile. *Grad students:* **Handshake AI Fellowship**. *Beginners:* apply to **TELUS** US listing and 2 W-2 customer-service roles in your state (Amazon, Apple, Concentrix, TTEC). | 3–5 applications |
-| **3** | Package one existing skill | Choose a narrow offer (Chapter 8). Build 2 portfolio samples. Draft profile with P09. | Offer sentence + 2 samples |
+| **3** | Package one existing skill | Choose a narrow offer (Chapter 10). Build 2 portfolio samples. Draft profile with P09. | Offer sentence + 2 samples |
 | **4** | Go live on a marketplace | Publish your **Upwork** profile (or **Fiverr** gig, or **Contra**). Send 3–5 proposals on posts from the last 24 hours (P12). | Profile live; 3–5 proposals |
 | **5** | Warm-network cash | Send T7 to 10 former colleagues/managers offering your service or asking for short-term contract leads. Apply on **Respondent** and **User Interviews**. | 10 messages; 2 study applications |
 | **6** | Assessments & interviews | Complete any pending AI interviews or qualification exams. Run P14/P16 practice first. Send 3–5 more proposals. | All pending assessments done |
@@ -1680,7 +2946,7 @@ For each high-priority posting:
 
 - Define 1–2 target roles and 15 target companies (remote-friendly, hiring in your function).
 - Build your master resume and LinkedIn (P03, P07/P08). Turn on Open to Work.
-- Run the **7-day networking plan** (Chapter 11).
+- Run the **7-day networking plan** (Chapter 13).
 - Set job alerts: LinkedIn (Remote filter, past 24 hours), Indeed, We Work Remotely, Remotive, Wellfound, YC Work at a Startup, Handshake (students).
 - **Output:** 5 tailored applications, 45-person contact list, 25 messages sent.
 
@@ -2042,22 +3308,22 @@ All 71 entries, with roles, requirements, pay, application steps, payment terms,
 :::
 
 ::: {.card}
-**OD016 · Appen (CrowdGen)**
+**OD016 · Appen Experts (formerly CrowdGen)**
 
 - **Status:** **Caution** · Crowd AI data
-- **Apply:** <https://crowdgen.com>
+- **Apply:** <https://experts.appen.com>
 - **Roles & tasks:** Search/social evaluation, annotation, data collection
 - **Beginner-friendly:** Yes
 - **US eligibility:** Yes
 - **Requirements:** Profile verification; project qualifications
 - **Evidence strength:** Medium
 - **Published pay:** Not published centrally; reviews cite $10–20/hr industry averages *(source: Third-party)*
-- **Application steps:** Register on CrowdGen → verification → apply to projects → qualify
+- **Application steps:** Register on Appen Experts (former CrowdGen users set a new password + MFA; migration completed Nov 2026) → verification → apply to projects → qualify
 - **Payment & fees:** No fee; bank/PayPal/Payoneer/Airtm
 - **Worker outcomes:** Indeed reviews (Apr–May 2026): little work available, pay timing issues; lost Google contract in 2024
 - **Challenges:** Low project volume
 - **Success strategies:** Register as a backup only
-- **Verified:** 2026-10-22 · Sources: [1](https://www.aitrainingjobs.it/appen-crowdgen-review-2026-ai-training-jobs-pay-tasks-reality/) · [2](https://remoteonlineevaluator.com/appen-review-from-a-real-worker/) · [3](https://hk.indeed.com/cmp/Appen/reviews)
+- **Verified:** 2026-10-22 · Sources: [1](https://www.aitrainingjobs.it/appen-crowdgen-review-2026-ai-training-jobs-pay-tasks-reality/) · [2](https://remoteonlineevaluator.com/appen-review-from-a-real-worker/) · [3](https://hk.indeed.com/cmp/Appen/reviews) · [4](https://app.crowdgen.com/)
 :::
 
 ::: {.card}
@@ -3112,7 +4378,7 @@ All 71 entries, with roles, requirements, pay, application steps, payment terms,
 
 # Appendix B: Worker Evidence Table {#appendix-b .unnumbered}
 
-51 documented items. Types: OFFICIAL, JOURNALISM, DATA, REVIEWS, ANECDOTE (see Chapter 6). The same data, with more columns, is in `WORKER_SUCCESS_RESEARCH.csv`.
+51 documented items. Types: OFFICIAL, JOURNALISM, DATA, REVIEWS, ANECDOTE (see Chapter 8). The same data, with more columns, is in `WORKER_SUCCESS_RESEARCH.csv`.
 
 | ID | Platform | Type | Pattern | What happened | Lesson | Src |
 |----|------|-----|----|------------------------------|--------------|--|
